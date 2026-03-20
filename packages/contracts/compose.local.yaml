@@ -1,0 +1,39 @@
+# docker compose -f compose.local.yaml down -v --remove-orphans
+# DOCKER_BUILDKIT=1 COMPOSE_DOCKER_CLI_BUILD=1 docker compose -f compose.local.yaml up -d --build
+
+services:
+  geth-init:
+    image: ethereum/client-go:v1.14.12
+    command: --datadir=/root/.ethereum init /root/.ethereum/genesis.json
+    volumes:
+      - ./data-geth:/root/.ethereum
+      - ./genesis.json:/root/.ethereum/genesis.json
+
+  geth:
+    image: ethereum/client-go:v1.14.12
+    ports:
+      - "8545:8545"
+      - "8546:8546"
+    volumes:
+      - ./data-geth:/root/.ethereum
+      - ./genesis.json:/root/.ethereum/genesis.json
+    command:
+      - --datadir=/root/.ethereum
+      - --http
+      - --http.api=eth,net,web3
+      - --http.addr=0.0.0.0
+      - --http.corsdomain=*
+      - --ws
+      - --ws.api=eth,net,web3
+      - --ws.addr=0.0.0.0
+      - --ws.origins=*
+      - --nodiscover
+      - --dev
+      - --dev.period=2
+      # - --gcmode archive
+      - --txpool.accountqueue=64
+      - --txpool.globalslots=64
+
+    depends_on:
+      geth-init:
+        condition: service_completed_successfully

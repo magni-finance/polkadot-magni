@@ -1,0 +1,8 @@
+FROM node:20.17.0-slim
+
+# install ps for node --watch
+RUN apt-get update && apt-get install -y procps && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /monorepo/packages/contracts
+
+CMD npx hardhat node

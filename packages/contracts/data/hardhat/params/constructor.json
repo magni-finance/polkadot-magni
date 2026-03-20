@@ -1,0 +1,279 @@
+{
+  "facets": {
+    "DVXPairsStorage": {
+      "initializeGroupLiquidationParams": {
+        "__comment__": "reinitializer(14), from GroupLiquidationParams.json"
+      },
+      "initializeNewFees": {
+        "__comment__": "reinitializer(16)",
+        "referralFeeP": "0e3",
+        "govFeeP": "31e3",
+        "triggerOrderFeeP": "0e3",
+        "dvxOtcFeeP": "0e3",
+        "dTokenFeeP": "69e3",
+        "__placeholder": ""
+      }
+    },
+
+    "DVXReferrals": {
+      "initializeReferrals": {
+        "__comment__": "reinitializer(3)",
+        "allyFeeP": "0e0",
+        "startReferrerFeeP": "0e0",
+        "targetVolumeUsd": "1000e3"
+      }
+    },
+
+    "DVXFeeTiers": {
+      "initializeFeeTiers": {
+        "__comment__": "reinitializer(4)",
+        "groupIndices": "from Groups.json",
+        "groupVolumeMultipliers": "from Groups.json",
+        "feeTiersIndices": "from FeeTiers.json",
+        "feeTiers": "from FeeTiers.json"
+      }
+    },
+
+    "DVXPriceImpact": {
+      "initializePriceImpact": {
+        "__comment__": "reinitializer(5)",
+        "windowsDuration": "90e0",
+        "windowsCount": "4e0"
+      },
+      "initializePairFactors": {
+        "__comment__": "reinitializer(13)",
+        "pairIndices": "from Pairs.json",
+        "protectionCloseFactors": "from Pairs.json",
+        "protectionCloseFactorBlocks": "from Pairs.json",
+        "cumulativeFactors": "from Pairs.json"
+      },
+      "initializeNegPnlCumulVolMultiplier": {
+        "__comment__": "reinitializer(17)",
+        "negPnlCumulVolMultiplier": "0.2e10"
+      }
+    },
+
+    "DVXTradingStorage": {
+      "initializeTradingStorage": {
+        "__comment__": "reinitializer(6)",
+        "dvx": "0x0000000000000000000000000000000000000000",
+        "dvx:comment": "will be zero address",
+        "dvxStaking": "0x0000000000000000000000000000000000000000",
+        "dvxStaking:comment": "will be zero address",
+        "collaterals": "from constructor.json (DTokens)",
+        "dTokens": "from constructor.json (DTokens)"
+      }
+    },
+
+    "DVXTriggerRewards": {
+      "initializeTriggerRewards": {
+        "__comment__": "reinitializer(7)",
+        "triggerTimeoutBlocks": "20e0"
+      }
+    },
+
+    "DVXTradingInteractions": {
+      "initializeTrading": {
+        "__comment__": "reinitializer(8)",
+        "marketOrdersTimeoutBlocks": "200e0",
+        "usersByPassTriggerLink": ["EOA:order-triggers[0]"]
+      }
+    },
+
+    "DVXTradingCallbacks": {
+      "initializeCallbacks": {
+        "__comment__": "reinitializer(9)",
+        "vaultClosingFeeP": "50"
+      },
+      "initializeTreasuryAddress": {
+        "__comment__": "reinitializer(15)",
+        "treasury": "EOA:treasury"
+      }
+    },
+
+    "DVXBorrowingFees": {
+      "__comment__": "NONE"
+    },
+
+    "DVXPriceAggregator": {
+      "initializePriceAggregator": {
+        "__comment__": "reinitializer(11)",
+        "linkToken": "0x0000000000000000000000000000000000000000",
+        "linkUsdPriceFeed": "0x0000000000000000000000000000000000000000",
+        "twapInterval": "3600",
+        "minAnswers": "3",
+        "nodes": [
+          "EOA:price-oracles[0]",
+          "EOA:price-oracles[1]",
+          "EOA:price-oracles[2]",
+          "EOA:price-oracles[3]",
+          "EOA:price-oracles[4]",
+          "EOA:price-oracles[5]",
+          "EOA:price-oracles[6]",
+          "EOA:price-oracles[7]",
+          "contract:OracleNode__0",
+          "contract:OracleNode__1",
+          "contract:OracleNode__2",
+          "contract:OracleNode__3"
+        ],
+        "jobIds": [
+          "0x3430623930323466393363393430326238353736633533636638643938653763",
+          "0x3430623930323466393363393430326238353736633533636638643938633765"
+        ],
+        "collateralIndices": "from constructor.json (DTokens)",
+        "dvxCollateralLiquidityPools": [
+          {
+            "pool": "contract:MockLiquidityPool__mWETH",
+            "isDvxToken0InLp": true,
+            "poolType": 0
+          },
+          {
+            "pool": "contract:MockLiquidityPool__mDAI",
+            "isDvxToken0InLp": true,
+            "poolType": 0
+          },
+          {
+            "pool": "contract:MockLiquidityPool__mUSDC",
+            "isDvxToken0InLp": true,
+            "poolType": 0
+          }
+        ],
+        "collateralUsdPriceFeeds": [
+          "contract:MockChainlink__WETH",
+          "contract:MockChainlink__DAI",
+          "contract:MockChainlink__USDC"
+        ]
+      }
+    },
+
+    "DVXOtc": {
+      "initializeOtc": {
+        "__comment__": "reinitializer(12)",
+        "config": {
+          "dvxTreasury": "0x0000000000000000000000000000000000000000",
+          "treasuryShareP": "10e10",
+          "stakingShareP": "0e0",
+          "burnShareP": "90e10",
+          "premiumP": "0.75e10"
+        }
+      }
+    },
+
+    "DVXMultiCall": {
+      "__comment__": "NONE"
+    }
+  },
+
+  "DTokens": [
+    {
+      "meta": {
+        "name": "DVX ETH",
+        "symbol": "dETH"
+      },
+      "contractAddresses": {
+        "asset": "contract:MockWETH",
+        "owner": "EOA:deployer",
+        "manager": "EOA:dToken-manager",
+        "admin": "EOA:dToken-admin",
+        "dvxToken": "0x0000000000000000000000000000000000000000",
+        "dvxPriceProvider": {
+          "addr": "0x0000000000000000000000000000000000000000",
+          "signature": "0x01234567"
+        }
+      },
+      "MIN_LOCK_DURATION": "1e0",
+      "maxAccOpenPnlDelta": "1e18",
+      "maxDailyAccPnlDelta": "1e18",
+      "withdrawLockThresholdsP": ["1e18", "2e18"],
+      "maxSupplyIncreaseDailyP": "1e18",
+      "lossesBurnP": "1e18",
+      "maxDvxSupplyMintDailyP": "0.05e18",
+      "maxDiscountP": "1e18",
+      "maxDiscountThresholdP": "100e18"
+    },
+    {
+      "meta": {
+        "name": "DVX DAI",
+        "symbol": "dDAI"
+      },
+      "contractAddresses": {
+        "asset": "contract:MockDAI",
+        "owner": "EOA:deployer",
+        "manager": "EOA:dToken-manager",
+        "admin": "EOA:dToken-admin",
+        "dvxToken": "0x0000000000000000000000000000000000000000",
+        "dvxPriceProvider": {
+          "addr": "0x0000000000000000000000000000000000000000",
+          "signature": "0x01234567"
+        }
+      },
+      "MIN_LOCK_DURATION": "1e0",
+      "maxAccOpenPnlDelta": "1e18",
+      "maxDailyAccPnlDelta": "1e18",
+      "withdrawLockThresholdsP": ["1e18", "2e18"],
+      "maxSupplyIncreaseDailyP": "1e18",
+      "lossesBurnP": "1e18",
+      "maxDvxSupplyMintDailyP": "0.05e18",
+      "maxDiscountP": "1e18",
+      "maxDiscountThresholdP": "100e18"
+    },
+    {
+      "meta": {
+        "name": "DVX USDC",
+        "symbol": "dUSDC"
+      },
+      "contractAddresses": {
+        "asset": "contract:MockUSDC",
+        "owner": "EOA:deployer",
+        "manager": "EOA:dToken-manager",
+        "admin": "EOA:dToken-admin",
+        "dvxToken": "0x0000000000000000000000000000000000000000",
+        "dvxPriceProvider": {
+          "addr": "0x0000000000000000000000000000000000000000",
+          "signature": "0x01234567"
+        }
+      },
+      "MIN_LOCK_DURATION": "1e0",
+      "maxAccOpenPnlDelta": "1e18",
+      "maxDailyAccPnlDelta": "1e18",
+      "withdrawLockThresholdsP": ["1e18", "2e18"],
+      "maxSupplyIncreaseDailyP": "1e18",
+      "lossesBurnP": "1e18",
+      "maxDvxSupplyMintDailyP": "0.05e18",
+      "maxDiscountP": "1e18",
+      "maxDiscountThresholdP": "100e18"
+    }
+  ],
+
+  "DTokenOpenPnlFeed": {
+    "LINK_FEE_BALANCE_DIVIDER": "1e1",
+    "linkToken": "0x0000000000000000000000000000000000000000",
+    "oracles": [
+      "EOA:open-pnl-oracles[0]",
+      "EOA:open-pnl-oracles[1]",
+      "EOA:open-pnl-oracles[2]",
+      "EOA:open-pnl-oracles[3]",
+      "EOA:open-pnl-oracles[4]",
+      "EOA:open-pnl-oracles[5]",
+      "EOA:open-pnl-oracles[6]",
+      "EOA:open-pnl-oracles[7]",
+      "contract:OracleNode__0",
+      "contract:OracleNode__1",
+      "contract:OracleNode__2",
+      "contract:OracleNode__3"
+    ],
+    "job": "0x0123456789012345678901234567890123456789012345678901234567890123",
+    "minAnswers": "3e0"
+  },
+
+  "OracleNode": {
+    "n": 4
+  },
+
+  "DTokenNft": {
+    "name": "DToken-POS",
+    "symbol": "DToken-POS"
+  },
+
+  "DTokenNftMinter": {}
+}

@@ -1,0 +1,50 @@
+# CoreDAO Mainnet Deployed Contracts
+
+Source branch: `vercel/coredao-mainnet`
+
+## Magni Core
+
+| Contract | Address | Block |
+| --- | --- | --- |
+| ProxyAdmin | `0xdabCb0f6F7ea0c1AaBaB1cc113b3C55367211e25` | 32091459 |
+| Account | `0x3fFf8A06Cd37f08A7EE1F9eb3C319cD39BE4e893` | 32124630 |
+| AccountFactory__Implementation | `0xe00b6d27A47D700C8b0CEF59942D6643A11943C9` | 32124632 |
+| AccountFactory__Proxy | `0xee268536c7C9Ff82fE8205F79870142eD44Fd174` | 32124634 |
+| AccountFactory | `0xee268536c7C9Ff82fE8205F79870142eD44Fd174` | 32124634 |
+| Registry__Implementation | `0x50A2Ad27C54F56ab21d95Aa6DA13acFfC74Cd7bC` | 32124636 |
+| Registry__Proxy | `0x6a32E6c0f99838a341D9f5b632234857741B79c2` | 32124638 |
+| Registry | `0x6a32E6c0f99838a341D9f5b632234857741B79c2` | 32124638 |
+| CallWhitelist__Implementation | `0x6C4804aA02DF6140D89071C9112F07a41877f4Dd` | 32124640 |
+| CallWhitelist__Proxy | `0x0369ef97Ba61fe42323942b3183C0FE128225C62` | 32124642 |
+| CallWhitelist | `0x0369ef97Ba61fe42323942b3183C0FE128225C62` | 32124642 |
+| MagniToken__mCORE | `0xa63B03CE7ff70A080fdcB369497eAEb2aFCeFC77` | 32124650 |
+| STCorePriceOracle | `0xB1e003C60aFaE0808EeAbD3f7Fa75F301FeDD569` | 32124652 |
+| STCoreAdapterStorage | `0xb32e9189e19c2671600Eb06Cb84dB06ab82d29ba` | 32124660 |
+| STCoreAdapter | `0x35EEb1f6Fd84182cdF9bb7C11da113662680Fc80` | 32124662 |
+| SimpleCauldron__mCORE__Implementation | `0xe33b7cC5745Fa29F8225A8a31425AFB64C7f8adF` | 32124664 |
+| SimpleCauldron__stCORE__Proxy | `0x2478873485ae5deC549477B6EEb40A7B60fBcfE8` | 32124666 |
+| SimpleCauldron__stCORE | `0x2478873485ae5deC549477B6EEb40A7B60fBcfE8` | 32124666 |
+
+## Tokens
+
+| Token | Address | Decimals |
+| --- | --- | --- |
+| stCORE | `0xb3a8f0f0da9ffc65318aa39e55079796093029ad` | 18 |
+| WCORE | `0x191E94fa59739e188dcE837F7f6978d84727AD01` | 18 |
+
+## Uniswap V3
+
+| Contract | Address |
+| --- | --- |
+| v3CoreFactory | `0x56C997d8F0900Db87838496fE4D733f306Fec0E3` |
+| multicall2 | `0x0420bf077b16887E710E5CF99987017D7188b2d4` |
+| proxyAdmin | `0x58DADc518BB9fa75d1b7c06D7a2E73Cda02D8986` |
+| tickLens | `0x86f95690d5174EbA3966F72E9A06c5F4d2d17218` |
+| nftDescriptorLibrary | `0x62916EbC2DaD871EbB40741508C9FBbd3667A0B0` |
+| nonfungibleTokenPositionDescriptor | `0x49517d3c32869Bd7C1b03Cd5C1b4CE767A7C49B4` |
+| descriptorProxy | `0x8D75f0D750C2a07FB6b9E54a4c005235bf8a37F6` |
+| nonfungibleTokenPositionManager | `0x3d489C04B78011D017a2C2D7Ca034983302F9FA2` |
+| v3Migrator | `0x20C040A7eD630a72E000487cc64640Fb7DbB6768` |
+| v3Staker | `0x2603166b5322A71d53062a6EfaA7a2734E987DbF` |
+| quoterV2 | `0xecae315D3BE0e2445d5644A529A095DA53722A0B` |
+| swapRouter02 | `0x026142E614E28F701c35eb7cf2A810b35c8F4966` |

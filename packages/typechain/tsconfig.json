@@ -1,0 +1,12 @@
+{
+  "extends": "../../config/typescript/tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "module": "commonjs",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "resolveJsonModule": true,
+    "strictPropertyInitialization": false
+  },
+  "exclude": ["./node_modules", "./quicktype", "./dist"]
+}

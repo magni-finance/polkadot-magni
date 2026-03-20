@@ -1,0 +1,114 @@
+{
+  "MockWKAIA": {
+    "address": "0x4Dd1927ba78d6F98163B89A13eF4508C135904cF",
+    "blockNumber": 197137225
+  },
+  "MockstKAIA": {
+    "address": "0x574b2Ddc8a9F6d14f585B9bE156F44F3c49C0822",
+    "blockNumber": 197137234
+  },
+  "MockgcKAIA": {
+    "address": "0x381147098F271E9ca6C80dc4ad43F6CD05EbD9EB",
+    "blockNumber": 197137240
+  },
+  "MockwgcKAIA": {
+    "address": "0xF6C41a5B12593120Af8f5E4ddFB949760ADBDCa0",
+    "blockNumber": 197137242
+  },
+  "ProxyAdmin": {
+    "address": "0xaB2B4D8B00DFefe1b2FA9459CCf5712975Afc1ab",
+    "blockNumber": 197137249
+  },
+  "Account": {
+    "address": "0x9f1D83Dc1c8e1B85F45156D8f9b6268f8A1e3349",
+    "blockNumber": 197137288
+  },
+  "AccountFactory__Implementation": {
+    "address": "0x3ff39e2AF34e1aC9Cb069f17f4819fc0E2505174",
+    "blockNumber": 197137289
+  },
+  "AccountFactory__Proxy": {
+    "address": "0x788ed66a98b5b451A5E77C7df7968691f3E76920",
+    "blockNumber": 197137348
+  },
+  "AccountFactory": {
+    "address": "0x788ed66a98b5b451A5E77C7df7968691f3E76920",
+    "blockNumber": 197137348
+  },
+  "Registry__Implementation": {
+    "address": "0xddD28aC7ead961D6c892b52Ff34fA2c97e9FF039",
+    "blockNumber": 197137350
+  },
+  "Registry__Proxy": {
+    "address": "0xA5A96fFceF72D7a40386D041670483E031Fb57fb",
+    "blockNumber": 197137352
+  },
+  "Registry": {
+    "address": "0xA5A96fFceF72D7a40386D041670483E031Fb57fb",
+    "blockNumber": 197137352
+  },
+  "CallWhitelist__Implementation": {
+    "address": "0xf0373CaD021fe8D97F352Cd0DfA56AFFAb3F3D79",
+    "blockNumber": 197137354
+  },
+  "CallWhitelist__Proxy": {
+    "address": "0xafC6eDC195B9e6330fAf20E1c7D390a65A68Da8a",
+    "blockNumber": 197137356
+  },
+  "CallWhitelist": {
+    "address": "0xafC6eDC195B9e6330fAf20E1c7D390a65A68Da8a",
+    "blockNumber": 197137356
+  },
+  "MagniToken__mKAIA__Implementation": {
+    "address": "0x7e0749BD2E65a62DBae8E1e772382De189BDe59e",
+    "blockNumber": 197137364
+  },
+  "MagniToken__mKAIA__Proxy": {
+    "address": "0x94e2892879D6e5a70f3A85437628931a91A02420",
+    "blockNumber": 197137366
+  },
+  "MagniToken__mKAIA": {
+    "address": "0x94e2892879D6e5a70f3A85437628931a91A02420",
+    "blockNumber": 197137366
+  },
+  "STKAIAPriceOracle": {
+    "address": "0xD9E507CcB1BA000D6a5c747A66F4E53d40448d8c",
+    "blockNumber": 197137384
+  },
+  "MockPriceOracle2__mKAIA_wgcKAIA": {
+    "address": "0xDc4f862E68075cDd14178e4b79474a12eF327d82",
+    "blockNumber": 197137394
+  },
+  "STKAIAAdapterStorage": {
+    "address": "0xB25e55550Ed20E2211BCB3D7068e1593a43dB286",
+    "blockNumber": 197137401
+  },
+  "STKAIAAdapter": {
+    "address": "0x38b0a259aD9A22A2eeF7683577262DaaF594Be65",
+    "blockNumber": 197137404
+  },
+  "SimpleCauldron__mKAIA__Implementation": {
+    "address": "0xA582520055622631F1fb4d404E7e602fb0CdaFCa",
+    "blockNumber": 197137406
+  },
+  "SimpleCauldron__stKAIA__Proxy": {
+    "address": "0xF8E09622519f173e064F83A6B6568F3992d20a54",
+    "blockNumber": 197137408
+  },
+  "SimpleCauldron__stKAIA": {
+    "address": "0xF8E09622519f173e064F83A6B6568F3992d20a54",
+    "blockNumber": 197137408
+  },
+  "SimpleAdapter__wgcKAIA": {
+    "address": "0x8F1e6a471DB45e4f4B358F29c06d97b22A3554aF",
+    "blockNumber": 197137428
+  },
+  "SimpleCauldron__wgcKAIA__Proxy": {
+    "address": "0xe65af449a292B87C64A191f26FB75189b91960b0",
+    "blockNumber": 197137433
+  },
+  "SimpleCauldron__wgcKAIA": {
+    "address": "0xe65af449a292B87C64A191f26FB75189b91960b0",
+    "blockNumber": 197137433
+  }
+}

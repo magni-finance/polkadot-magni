@@ -1,0 +1,117 @@
+%% Magni Finance System Architecture Diagram
+
+graph TB
+    %% User Layer
+    subgraph "User Layer"
+        User[User EOA]
+        UserWallet[Wallet Interface]
+    end
+    
+    %% Account Abstraction Layer  
+    subgraph "Account Abstraction"
+        AccountFactory[Account Factory<br/>- Creates account proxies<br/>- Version management<br/>- One account per user]
+        AccountProxy[Account Proxy<br/>- Minimal proxy pattern<br/>- Persistent address<br/>- Low gas deployment]
+        AccountImpl[Account Implementation<br/>- Business logic<br/>- Function execution<br/>- Meta-transaction support]
+    end
+    
+    %% Core Infrastructure
+    subgraph "Core Infrastructure"
+        Registry[Registry<br/>- Central coordinator<br/>- Contract validation<br/>- Relationship mapping]
+        MagniBTC[MagniBTC Token<br/>- Debt token<br/>- Controlled minting<br/>- Cauldron-only access]
+        CallPolicy[Call Policy<br/>- Function whitelisting<br/>- Solvency validation<br/>- Access control]
+    end
+    
+    %% Lending Markets
+    subgraph "Lending Markets"
+        direction TB
+        subgraph "ERC4626 Markets"
+            ERC4626Cauldron[ERC4626 Cauldron<br/>- Vault integration<br/>- Standard protocols]
+            ERC4626Adapter[ERC4626 Adapter<br/>- Standard vault interface<br/>- Asset conversion]
+        end
+        
+        subgraph "Simple Markets"
+            SimpleCauldron[Simple Cauldron<br/>- Direct token staking<br/>- Basic yield strategies]
+            SimpleAdapter[Simple Adapter<br/>- Token farming<br/>- Minimal overhead]
+        end
+        
+        subgraph "Smart Chef Markets"
+            SmartChefCauldron[Smart Chef Cauldron<br/>- LP token integration<br/>- PancakeSwap farms]
+            SmartChefAdapter[Smart Chef Adapter<br/>- LP farming<br/>- Reward distribution]
+        end
+    end
+    
+    %% External Protocols
+    subgraph "External Protocols"
+        ERC4626Vault[ERC4626 Vaults<br/>- Yearn Finance<br/>- AAVE v3<br/>- Compound v3]
+        TokenFarms[Token Farms<br/>- Staking contracts<br/>- Reward pools]
+        PancakeSwap[PancakeSwap<br/>- LP pools<br/>- Smart Chef farms<br/>- Yield farming]
+    end
+    
+    %% Oracle System
+    subgraph "Oracle System"
+        Oracle[Price Oracle<br/>- Price feeds<br/>- Liquidation data<br/>- Exchange rates]
+        ChainlinkFeeds[Chainlink Feeds<br/>- Decentralized oracles<br/>- Price aggregation]
+    end
+    
+    %% Connections - User Layer
+    User --> UserWallet
+    UserWallet --> AccountProxy
+    
+    %% Connections - Account System
+    User -.->|"Creates"| AccountFactory
+    AccountFactory -->|"Deploys"| AccountProxy
+    AccountProxy -->|"Delegates to"| AccountImpl
+    
+    %% Connections - Core Infrastructure
+    Registry --> AccountFactory
+    Registry --> MagniBTC
+    Registry --> CallPolicy
+    AccountImpl --> CallPolicy
+    
+    %% Connections - Lending Markets
+    AccountImpl --> ERC4626Cauldron
+    AccountImpl --> SimpleCauldron
+    AccountImpl --> SmartChefCauldron
+    
+    ERC4626Cauldron --> ERC4626Adapter
+    SimpleCauldron --> SimpleAdapter
+    SmartChefCauldron --> SmartChefAdapter
+    
+    %% Connections - External Integration
+    ERC4626Adapter --> ERC4626Vault
+    SimpleAdapter --> TokenFarms
+    SmartChefAdapter --> PancakeSwap
+    
+    %% Connections - Token System
+    ERC4626Cauldron --> MagniBTC
+    SimpleCauldron --> MagniBTC
+    SmartChefCauldron --> MagniBTC
+    
+    %% Connections - Oracle System
+    ERC4626Cauldron --> Oracle
+    SimpleCauldron --> Oracle
+    SmartChefCauldron --> Oracle
+    Oracle --> ChainlinkFeeds
+    
+    %% Connections - Registry Relationships
+    Registry -.->|"Validates"| ERC4626Cauldron
+    Registry -.->|"Validates"| SimpleCauldron
+    Registry -.->|"Validates"| SmartChefCauldron
+    Registry -.->|"Maps"| ERC4626Adapter
+    Registry -.->|"Maps"| SimpleAdapter
+    Registry -.->|"Maps"| SmartChefAdapter
+    
+    %% Styling
+    classDef userLayer fill:#e3f2fd
+    classDef accountLayer fill:#e8f5e8  
+    classDef coreLayer fill:#fff3e0
+    classDef lendingLayer fill:#f3e5f5
+    classDef externalLayer fill:#fce4ec
+    classDef oracleLayer fill:#e0f2f1
+    
+    class User,UserWallet userLayer
+    class AccountFactory,AccountProxy,AccountImpl accountLayer
+    class Registry,MagniBTC,CallPolicy coreLayer
+    class ERC4626Cauldron,ERC4626Adapter,SimpleCauldron,SimpleAdapter,SmartChefCauldron,SmartChefAdapter lendingLayer
+    class ERC4626Vault,TokenFarms,PancakeSwap externalLayer
+    class Oracle,ChainlinkFeeds oracleLayer

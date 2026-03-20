@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Production
+dist/
+build/
+
+# Testing
+coverage/
+
+# Extensions
+extensions/
+
+# Generated files
+*.min.js
+*.min.css
+
+# Config files that shouldn't be formatted
+tsconfig.json
+tsconfig.*.json
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store

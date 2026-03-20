@@ -1,0 +1,26 @@
+{
+  "folders": [
+    { "path": ".", "name": "root" },
+    { "path": "packages/common", "name": "common" },
+    { "path": "packages/contracts", "name": "contracts" },
+    { "path": "packages/deployment", "name": "deployment" },
+    { "path": "packages/frontend", "name": "frontend" },
+    { "path": "packages/price-utils", "name": "price-utils" },
+    { "path": "packages/typechain", "name": "typechain" },
+  ],
+  "settings": {
+    "solidity.compileUsingRemoteVersion": "v0.8.23+commit.f704f362",
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/abi/**/*": true,
+      "**/dist/**/*": true,
+      "**/typechain/**/*": true,
+      "**/typechain-types/**/*": true,
+    },
+    "search.quickOpen.includeSymbols": false,
+    "workbench.commandPalette.experimental.enableNaturalLanguageSearch": false,
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "search.useGlobalIgnoreFiles": true,
+    "search.useParentIgnoreFiles": true,
+  },
+}

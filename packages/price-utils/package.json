@@ -1,0 +1,64 @@
+{
+  "name": "@IHB1-Foundation/magni-price-utils",
+  "version": "1.0.0",
+  "description": "USD price fetching utilities for various cryptocurrency data sources",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "mocha",
+    "test:watch": "mocha --watch",
+    "test:coverage": "nyc mocha",
+    "lint": "pnpm run format:check && pnpm run eslint",
+    "lint:fix": "pnpm run format && pnpm run eslint:fix",
+    "format": "prettier --write \"**/*.{ts,md,json}\"",
+    "format:check": "prettier --check \"**/*.{ts,md,json}\"",
+    "eslint": "eslint src",
+    "eslint:fix": "eslint src --fix",
+    "clean": "rimraf dist tsconfig.tsbuildinfo"
+  },
+  "keywords": [
+    "crypto",
+    "price",
+    "coingecko",
+    "coinmarketcap",
+    "pyth",
+    "bitcoin",
+    "ethereum",
+    "defi"
+  ],
+  "author": "Magni Finance",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "6.13.4",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/chai-as-promised": "^7.1.8",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^20.10.5",
+    "@typescript-eslint/eslint-plugin": "^8.41.0",
+    "@typescript-eslint/parser": "^8.41.0",
+    "chai": "^4.3.10",
+    "chai-as-promised": "^7.1.1",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-mocha": "^11.1.0",
+    "mocha": "^10.2.0",
+    "nyc": "^15.1.0",
+    "rimraf": "^6.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "5.9.2"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

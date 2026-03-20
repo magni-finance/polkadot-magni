@@ -1,0 +1,3 @@
+- WCORE: https://scan.coredao.org/token/0x191e94fa59739e188dce837f7f6978d84727ad01
+- STCore: https://scan.coredao.org/token/0xb3a8f0f0da9ffc65318aa39e55079796093029ad
+- Earn: https://scan.coredao.org/address/0xf5fA1728bABc3f8D2a617397faC2696c958C3409#code

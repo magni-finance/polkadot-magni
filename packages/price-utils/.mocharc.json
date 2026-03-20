@@ -1,0 +1,12 @@
+{
+  "extension": ["ts"],
+  "spec": "src/**/*.test.ts",
+  "require": "ts-node/register",
+  "recursive": true,
+  "timeout": 5000,
+  "exit": true,
+  "colors": true,
+  "reporter": "spec",
+  "watch-files": ["src/**/*.ts"],
+  "watch-ignore": ["node_modules", "dist"]
+}

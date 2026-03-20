@@ -1,0 +1,35 @@
+{
+  "formatter": {
+    "enabled": true,
+    "useEditorconfig": true,
+    "formatWithErrors": false,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineEnding": "lf",
+    "lineWidth": 120,
+    "attributePosition": "auto",
+    "bracketSpacing": true,
+    "ignore": ["**/node_modules", "**/dist", "**/build", "**/.next", "**/coverage", "**/extensions"]
+  },
+  "organizeImports": { "enabled": true },
+  "linter": { 
+    "enabled": true,
+    "ignore": ["**/node_modules", "**/dist", "**/build", "**/.next", "**/coverage", "**/extensions"]
+  },
+  "javascript": {
+    "formatter": {
+      "jsxQuoteStyle": "double",
+      "quoteProperties": "asNeeded",
+      "trailingCommas": "all",
+      "semicolons": "asNeeded",
+      "arrowParentheses": "always",
+      "bracketSameLine": false,
+      "quoteStyle": "single",
+      "attributePosition": "auto",
+      "bracketSpacing": true
+    }
+  },
+  "files": {
+    "ignore": ["node_modules", "dist", "build", ".next", "coverage", "extensions", "*.min.js", "*.min.css"]
+  }
+}

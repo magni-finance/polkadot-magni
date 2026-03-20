@@ -1,0 +1,11 @@
+{
+  "buildCommand": "pnpm --filter @IHB1-Foundation/magni-common build && pnpm --filter @IHB1-Foundation/magni-contracts build && pnpm --filter typechain build && cd packages/frontend && node_modules/.bin/vite build",
+  "outputDirectory": "packages/frontend/dist",
+  "installCommand": "pnpm install",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

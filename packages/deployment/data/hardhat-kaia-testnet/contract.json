@@ -1,0 +1,70 @@
+{
+  "MockWKAIA": {
+    "address": "0x8CD085Bbe630Eac7912353aAAb4CEb3d2641c4d4",
+    "blockNumber": 1
+  },
+  "MockstKAIA": {
+    "address": "0x9A8C70D2c86FDf30cb00Fa08EA7E6F92FCE035BF",
+    "blockNumber": 1
+  },
+  "MockgcKAIA": {
+    "address": "0x90A9FD59146EF566331456B93274785d0d094033",
+    "blockNumber": 1
+  },
+  "MockwgcKAIA": {
+    "address": "0xA8ead175b9F48bC393f086F4c3041015caCa6682",
+    "blockNumber": 1
+  },
+  "ProxyAdmin": {
+    "address": "0x0cf86fB7852f60A3a2e98d22E4Bbc71c2C9a57c2",
+    "blockNumber": 1
+  },
+  "Account": {
+    "address": "0x0355c4d9B6C64c6CA436b9520B5E8D6c3781d607",
+    "blockNumber": 1
+  },
+  "AccountFactory": {
+    "address": "0x2186d551E855A5CAFd80877fd4A2DEEF3C146A9e",
+    "blockNumber": 1
+  },
+  "Registry": {
+    "address": "0x1A80069a0cA012E2512E24c489c9cCcF7812D218",
+    "blockNumber": 1
+  },
+  "CallWhitelist": {
+    "address": "0x4e36a0De3c372352a6817299d6A027561A6AEBb2",
+    "blockNumber": 1
+  },
+  "MagniBTC": {
+    "address": "0x1fa80961C85A1a0A92A55044833b4D68Ea908bDA",
+    "blockNumber": 1
+  },
+  "GenericPriceOracle__mBTC_stKAIA": {
+    "address": "0xFC6CA20a7ea1D6d0489d289F0D3EfF113f915713",
+    "blockNumber": 1
+  },
+  "GenericPriceOracle__mBTC_wgcKAIA": {
+    "address": "0x5ebD26dE7fbEdFE2bDdfC88d996FC691AF651daA",
+    "blockNumber": 1
+  },
+  "STKAIAAdapterStorage": {
+    "address": "0x065Bfaa1A76c7ecB42d042B8229575CEab21C370",
+    "blockNumber": 1
+  },
+  "STKAIAAdapter": {
+    "address": "0x562A6634a3bc08D5C1A8782F9978ee5F0a18DF92",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__stKAIA": {
+    "address": "0x2E2A71a4eF757Da4CDbA4946D53957EdAAAb2424",
+    "blockNumber": 1
+  },
+  "SimpleAdapter__wgcKAIA": {
+    "address": "0xc349FA6C78283D945f118dCf4C81576632a3A253",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__wgcKAIA": {
+    "address": "0xbedf1F614857efe3FaCA96f6922Ffb0536818B5b",
+    "blockNumber": 1
+  }
+}

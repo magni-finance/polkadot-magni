@@ -1,0 +1,32 @@
+{
+  "localhost": {
+    "AccountFactory": {
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "startBlock": 1
+    }
+  },
+  "coredao-testnet": {
+    "AccountFactory": {
+      "address": "0x71b528B23bDD61fF20e93ECeecbC2bfEf71f99AF",
+      "startBlock": 8513422
+    }
+  },
+  "kaia-testnet": {
+    "AccountFactory": {
+      "address": "0x788ed66a98b5b451A5E77C7df7968691f3E76920",
+      "startBlock": 197137348
+    }
+  },
+  "moonbase-alpha": {
+    "AccountFactory": {
+      "address": "0x1F638B9A655a033F133A4D4D5C2a4e72824E4A15",
+      "startBlock": 15641420
+    }
+  },
+  "hardhat-kaia-testnet": {
+    "AccountFactory": {
+      "address": "0x2186d551E855A5CAFd80877fd4A2DEEF3C146A9e",
+      "startBlock": 1
+    }
+  }
+}

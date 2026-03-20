@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/call-whitelist.schema.json",
+  "values": [
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__xcvDOT"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__xcLDOT"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__xcvDOT"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__xcLDOT"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "$id": "call-whitelist.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Call Whitelist Data Schema",
+  "type": "object",
+  "properties": {
+    "values": {
+      "type": "array",
+      "description": "Array of data",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "description": "Description of the data"
+          },
+          "$comment": {
+            "type": "string"
+          },
+          "contract": {
+            "type": "object",
+            "description": "Message call target contract name or address",
+            "properties": {
+              "artifact": {
+                "type": "string",
+                "description": "Contract artifact name or full qualified path"
+              },
+              "name": {
+                "type": "string",
+                "description": "Contract name"
+              },
+              "address": {
+                "type": "string",
+                "description": "Contract address (EIP-55 checksum)"
+              },
+              "$comment": {
+                "type": "string"
+              }
+            },
+            "oneOf": [{ "required": ["name"] }, { "required": ["address"] }],
+            "additionalProperties": false
+          },
+          "methods": {
+            "type": "array",
+            "description": "Array of function data",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "Function name"
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "4 bytes function selector"
+                },
+                "allowedType": {
+                  "type": "string",
+                  "description": "Allowed function type",
+                  "enum": ["NONE", "CHECK_SOLVENCY", "NO_CHECK"]
+                },
+                "$comment": {
+                  "type": "string"
+                }
+              },
+              "oneOf": [
+                { "required": ["name", "allowedType"] },
+                { "required": ["selector", "allowedType"] }
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["contract", "methods"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["values"]
+}

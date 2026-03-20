@@ -1,0 +1,194 @@
+{
+  "MockBTC": {
+    "address": "0xBBd8510aBEcc8D54A57eE5bD2E6004E585d65722",
+    "blockNumber": 8513392
+  },
+  "MockWCORE": {
+    "address": "0xBA6F1c8ebE3A885e3479d93e3Dc80d6B4fBa7c05",
+    "blockNumber": 8513394
+  },
+  "MockLBTC": {
+    "address": "0x8aC6eBc34bd0fC61788f4F9a0045c3864B76a4FE",
+    "blockNumber": 8513395
+  },
+  "MocklstBTC": {
+    "address": "0x1301f7efB3bD9a42279bFd97117ea285E8Cbe1af",
+    "blockNumber": 8513397
+  },
+  "MockstCORE": {
+    "address": "0x75c347E2b1f4275559c12EDbdE838c24e6bB0ce9",
+    "blockNumber": 8513412
+  },
+  "MockEarn": {
+    "address": "0x3456110D0C50c409FD71f5DeC7E12E761A572fbD",
+    "blockNumber": 8513413
+  },
+  "ProxyAdmin": {
+    "address": "0x121A0Af8726CE0c00E3F2759e9d469C0aB664891",
+    "blockNumber": 8513419
+  },
+  "Account": {
+    "address": "0xc672fdBBE8A8646f10ad2C1EF003643975427b20",
+    "blockNumber": 8513420
+  },
+  "AccountFactory__Implementation": {
+    "address": "0xbB0fdb8f69d1DE369B944855DAE006D5f0048903",
+    "blockNumber": 8513421
+  },
+  "AccountFactory__Proxy": {
+    "address": "0x71b528B23bDD61fF20e93ECeecbC2bfEf71f99AF",
+    "blockNumber": 8513422
+  },
+  "AccountFactory": {
+    "address": "0x71b528B23bDD61fF20e93ECeecbC2bfEf71f99AF",
+    "blockNumber": 8513422
+  },
+  "Registry__Implementation": {
+    "address": "0xC31e91c2D764E1bcf0251BC5D8496d7b870c70EC",
+    "blockNumber": 8513424
+  },
+  "Registry__Proxy": {
+    "address": "0x64Ff7144D130fAD749785fD53004df68D5636d6f",
+    "blockNumber": 8513425
+  },
+  "Registry": {
+    "address": "0x64Ff7144D130fAD749785fD53004df68D5636d6f",
+    "blockNumber": 8513425
+  },
+  "CallWhitelist__Implementation": {
+    "address": "0xDBbaD2536969f7e60923E87ec8be120794c7B232",
+    "blockNumber": 8513426
+  },
+  "CallWhitelist__Proxy": {
+    "address": "0x791b2Cdf4cC580cab8c3Caa1576eE217688c7f5b",
+    "blockNumber": 8513427
+  },
+  "CallWhitelist": {
+    "address": "0x791b2Cdf4cC580cab8c3Caa1576eE217688c7f5b",
+    "blockNumber": 8513427
+  },
+  "MagniToken__mBTC__Implementation": {
+    "address": "0xd1E2DD75444cd3720a8240B6370ad5D41f2e47F9",
+    "blockNumber": 8513432
+  },
+  "MagniToken__mBTC__Proxy": {
+    "address": "0x27e5a606BB39B74acA70641e66eCb76eb2749918",
+    "blockNumber": 8513433
+  },
+  "MagniToken__mBTC": {
+    "address": "0x27e5a606BB39B74acA70641e66eCb76eb2749918",
+    "blockNumber": 8513433
+  },
+  "MagniToken__mCORE__Implementation": {
+    "address": "0x5Eff5dA44e40E86314fb8B6aE9C04201Cf2d1deD",
+    "blockNumber": 8513434
+  },
+  "MagniToken__mCORE__Proxy": {
+    "address": "0xE228cfA2beB94d313B109A5Ff5a457279858eaE9",
+    "blockNumber": 8513435
+  },
+  "MagniToken__mCORE": {
+    "address": "0xE228cfA2beB94d313B109A5Ff5a457279858eaE9",
+    "blockNumber": 8513435
+  },
+  "MockPriceOracle__BTC_USD": {
+    "address": "0xd84aafF5037709234Ad0A3039490E6001CB35c6b",
+    "blockNumber": 8513450
+  },
+  "MockPriceOracle__WCORE_USD": {
+    "address": "0x3E80524E5920f871814CF1bbE828eb85c214193A",
+    "blockNumber": 8513451
+  },
+  "MockPriceOracle__mBTC_USD": {
+    "address": "0x7Ae53dD06Ed316Ee6aA3196C53b15384b1ce88b3",
+    "blockNumber": 8513452
+  },
+  "MockPriceOracle2__mBTC_BTC": {
+    "address": "0xFB8006eF57f02C260f33B7A3b45E6dC45D98355D",
+    "blockNumber": 8513453
+  },
+  "MockPriceOracle2__mBTC_LBTC": {
+    "address": "0xF471C3525ecdc751676Af2D9D4098e8D33dCeb9a",
+    "blockNumber": 8513454
+  },
+  "MockPriceOracle2__mBTC_lstBTC": {
+    "address": "0xfF6D8f2F4c606e932273837c599451E78dB07a39",
+    "blockNumber": 8513455
+  },
+  "STCorePriceOracle": {
+    "address": "0x49092aA3B185404a0437D125215fb2cDCbd9d353",
+    "blockNumber": 8513458
+  },
+  "MockPriceOracle2__mCORE_stCORE": {
+    "address": "0x8577d03417c518e0DBbD41b64E7c2F04B579DB58",
+    "blockNumber": 8513459
+  },
+  "SimpleAdapter__LBTC": {
+    "address": "0xF09Ad5f06Ab873f7DBd6F01BDc00bF17a8C484D9",
+    "blockNumber": 8513464
+  },
+  "SimpleCauldron__mBTC__Implementation": {
+    "address": "0xD1412731C06FC81063Ae0442e2F3dC31c1976ceA",
+    "blockNumber": 8513497
+  },
+  "SimpleCauldron__LBTC__Proxy": {
+    "address": "0x17486531102a11D064fc04Ee50c9cB31F957AFd7",
+    "blockNumber": 8513499
+  },
+  "SimpleCauldron__LBTC": {
+    "address": "0x17486531102a11D064fc04Ee50c9cB31F957AFd7",
+    "blockNumber": 8513499
+  },
+  "SimpleAdapter__lstBTC": {
+    "address": "0x0B15502B68D53f08Fa21BE4Db0dA6364Eb6aD04a",
+    "blockNumber": 8513502
+  },
+  "SimpleCauldron__lstBTC__Proxy": {
+    "address": "0x51fCAd4b276b22e07ee9Adca06C0Fd245Ca7D648",
+    "blockNumber": 8513504
+  },
+  "SimpleCauldron__lstBTC": {
+    "address": "0x51fCAd4b276b22e07ee9Adca06C0Fd245Ca7D648",
+    "blockNumber": 8513504
+  },
+  "STCoreAdapterStorage": {
+    "address": "0xb7023b38AD3Ae6A4088fBc56c49666d32A2516D4",
+    "blockNumber": 8513512
+  },
+  "MockSTCoreAdapter": {
+    "address": "0x1Eb01Fe26d9B166B7C46559d52a7001d4a5f6a38",
+    "blockNumber": 8513513
+  },
+  "SimpleCauldron__mCORE__Implementation": {
+    "address": "0x510f91795e5103fDBc56be8492664b849Ad23c98",
+    "blockNumber": 8513515
+  },
+  "SimpleCauldron__stCORE__Proxy": {
+    "address": "0x936F34c19fbA74E6b46b8386C2ec703dF3a450Cd",
+    "blockNumber": 8513534
+  },
+  "SimpleCauldron__stCORE": {
+    "address": "0x936F34c19fbA74E6b46b8386C2ec703dF3a450Cd",
+    "blockNumber": 8513534
+  },
+  "MockbfBTC": {
+    "address": "0x395DE463FC8d3A7dbb99d3D90390c2D79baae8f3",
+    "blockNumber": 8547282
+  },
+  "MockPriceOracle2__mBTC_bfBTC": {
+    "address": "0x9295c4F463B64d498B037970F2F3BCc7E72d51d9",
+    "blockNumber": 8547286
+  },
+  "SimpleAdapter__bfBTC": {
+    "address": "0x88b516c3b1edF1d6855ce6D5eb59BFb8BdE1Ee04",
+    "blockNumber": 8547305
+  },
+  "SimpleCauldron__bfBTC__Proxy": {
+    "address": "0xDd5F4319eC4D54Ef760B829e593ea60c72Ac66e4",
+    "blockNumber": 8547307
+  },
+  "SimpleCauldron__bfBTC": {
+    "address": "0xDd5F4319eC4D54Ef760B829e593ea60c72Ac66e4",
+    "blockNumber": 8547307
+  }
+}

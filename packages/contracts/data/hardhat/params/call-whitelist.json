@@ -1,0 +1,445 @@
+{
+  "$schema": "../../schema/call-whitelist.schema.json",
+  "values": [
+    {
+      "contract": {
+        "artifact": "MockSmartChefStrategy",
+        "name": "MockSmartChefStrategy__BTC_USDC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "withdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "emergencyWithdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "MockSmartChefStrategy",
+        "name": "MockSmartChefStrategy__BTC_WETH"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "withdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "emergencyWithdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "MockERC4626Strategy",
+        "name": "MockERC4626Strategy__BTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "mint",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "withdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "MockERC4626Strategy",
+        "name": "MockERC4626Strategy__WETH"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "mint",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "withdraw",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "ERC4626Adapter__BTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "ERC4626Adapter__WETH"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SmartChefAdapter__BTC_USDC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SmartChefAdapter__BTC_WETH"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__LBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__wstETH"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__lstBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__bfBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "MockSTCoreAdapter"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__wgcKAIA"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "STKAIAAdapter"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "ERC4626Cauldron__BTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "ERC4626Cauldron__WETH"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SmartChefCauldron__BTC_USDC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SmartChefCauldron__BTC_WETH"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__LBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__wstETH"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__lstBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__bfBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__stCORE"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__wgcKAIA"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__stKAIA"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    }
+  ]
+}

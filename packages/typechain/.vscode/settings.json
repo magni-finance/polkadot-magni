@@ -1,0 +1,9 @@
+{
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/abi": true,
+    "**/abi/**/*": true,
+    "**/dist/**/*": true,
+    "**/src/**/*": true
+  }
+}

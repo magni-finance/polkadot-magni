@@ -1,0 +1,90 @@
+{
+  "MockPriceOracle__mBTC_USD": {
+    "address": "0xc5a5C42992dECbae36851359345FE25997F5C42d",
+    "blockNumber": 1
+  },
+  "MockPriceOracle__stCORE_USD": {
+    "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+    "blockNumber": 1
+  },
+  "MockPriceOracle2__mBTC_stCORE": {
+    "address": "0xE6E340D132b5f46d1e472DebcD681B2aBc16e57E",
+    "blockNumber": 1
+  },
+  "ProxyAdmin": {
+    "address": "0xc3e53F4d16Ae77Db1c982e75a937B9f60FE63690",
+    "blockNumber": 1
+  },
+  "Account": {
+    "address": "0x84eA74d481Ee0A5332c457a4d796187F6Ba67fEB",
+    "blockNumber": 1
+  },
+  "AccountFactory__Implementation": {
+    "address": "0x9E545E3C0baAB3E08CdfD552C960A1050f373042",
+    "blockNumber": 1
+  },
+  "AccountFactory__Proxy": {
+    "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+    "blockNumber": 1
+  },
+  "AccountFactory": {
+    "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+    "blockNumber": 1
+  },
+  "Registry__Implementation": {
+    "address": "0x1613beB3B2C4f22Ee086B2b38C1476A3cE7f78E8",
+    "blockNumber": 1
+  },
+  "Registry__Proxy": {
+    "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+    "blockNumber": 1
+  },
+  "Registry": {
+    "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+    "blockNumber": 1
+  },
+  "CallWhitelist__Implementation": {
+    "address": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+    "blockNumber": 1
+  },
+  "CallWhitelist__Proxy": {
+    "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+    "blockNumber": 1
+  },
+  "CallWhitelist": {
+    "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+    "blockNumber": 1
+  },
+  "MagniToken__mBTC__Implementation": {
+    "address": "0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf",
+    "blockNumber": 1
+  },
+  "MagniToken__mBTC__Proxy": {
+    "address": "0x0E801D84Fa97b50751Dbf25036d067dCf18858bF",
+    "blockNumber": 1
+  },
+  "MagniToken__mBTC": {
+    "address": "0x0E801D84Fa97b50751Dbf25036d067dCf18858bF",
+    "blockNumber": 1
+  },
+  "STCoreAdapterStorage": {
+    "address": "0x9d4454B023096f34B160D6B654540c56A1F81688",
+    "blockNumber": 1
+  },
+  "STCoreAdapter": {
+    "address": "0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__mBTC__Implementation": {
+    "address": "0x36C02dA8a0983159322a80FFE9F24b1acfF8B570",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__stCORE__Proxy": {
+    "address": "0x809d550fca64d94Bd9F66E60752A544199cfAC3D",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__stCORE": {
+    "address": "0x809d550fca64d94Bd9F66E60752A544199cfAC3D",
+    "blockNumber": 1
+  }
+}

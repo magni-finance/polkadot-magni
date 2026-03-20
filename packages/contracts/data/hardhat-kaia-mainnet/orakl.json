@@ -1,0 +1,14 @@
+{
+  "CORE-USDT": {
+    "proxy": "0x38910e6fa44cef4896ad34d01399b21ecdf88193",
+    "feed": "0xd20406542de036c9e0fb9b61c4693b9bca12eb1e"
+  },
+  "KAIA-USDT": {
+    "proxy": "0x9254cd72f207cc231a2307eac5e4bfa316eb0c2e",
+    "feed": "0xe5eaed32b3abc15657d703d4996d830b7a064da4"
+  },
+  "BTC-USDT": {
+    "proxy": "0x60893bbd0fea7d6dbd94a85a4f1897ad68d93394",
+    "feed": "0x624c060ea3fe93321e40530f3f7e587545d594aa"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "@IHB1-Foundation/magni-deployment",
+  "version": "0.0.1",
+  "description": "Deployed smart contracts",
+  "homepage": "https://github.com/IHB1-Foundation/magni-monorepo/tree/main/packages/deployment",
+  "repository": "github:IHB1-Foundation/magni-monorepo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [],
+  "author": "IHB1-Foundation",
+  "license": "ISC",
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "clean": "rimraf dist tsconfig.tsbuildinfo",
+    "prebuild": "./generate-quicktype.ts",
+    "build": "tsc",
+    "lint": "pnpm run format:check && pnpm run eslint",
+    "lint:fix": "pnpm run format && pnpm run eslint:fix",
+    "eslint": "eslint .",
+    "eslint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{ts,md,json}\"",
+    "format:check": "prettier --check \"**/*.{ts,md,json}\"",
+    "version": "pnpm version"
+  },
+  "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/node": "20.17.0",
+    "eslint": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.41.0",
+    "@typescript-eslint/parser": "^8.41.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-mocha": "^11.1.0",
+    "glob": "11.0.0",
+    "prettier": "3.3.3",
+    "quicktype": "23.0.170",
+    "rimraf": "^6.0.1",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.2"
+  }
+}

@@ -1,0 +1,875 @@
+{
+  "MockWETH": [
+    {
+      "address": "0x8464135c8F25Da09e49BC8782676a84730C318bC",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6980251c20b9433fea58daad295f5d02f7c4f6c9255864a17d9daeefd924fd60",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockDAI": [
+    {
+      "address": "0x71C95911E9a5D330f4D621842EC243EE1343292e",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x43ac470a6ac5c8e276ff2d6037120be1a219b33b49aee7e15f8733dbb4558b89",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockUSDC": [
+    {
+      "address": "0x948B3c65b89DF0B4894ABE91E6D02FE579834F8F",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xee262d8983751b951a2e70d3c3e8aebaf9bc3b4fde2f54bdc3abbf2d9af7f65c",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockBTC": [
+    {
+      "address": "0x712516e61C8B383dF4A63CFe83d7701Bce54B03e",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xd01720be0c482f76512eeb7569b216c7bae1155465c16b03be4db582a3a958ea",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockWCORE": [
+    {
+      "address": "0xbCF26943C0197d2eE0E5D05c716Be60cc2761508",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7118faafe9280a078b019f26689eff44dfed3fa8c55541846e4ee3702d7f5655",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockWKAIA": [
+    {
+      "address": "0x59F2f1fCfE2474fD5F0b9BA1E73ca90b143Eb8d0",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xd23ddb4442a20771d7065b73e4d9cfb3b0a9f9c66c9bf75136ea20a445106cd5",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockLBTC": [
+    {
+      "address": "0xC6bA8C3233eCF65B761049ef63466945c362EdD2",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x98b45499a062f2fdc5e019a644ae12508db4cb95c2ea6ef80147c1ddef27f787",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockwstETH": [
+    {
+      "address": "0x1275D096B9DBf2347bD2a131Fb6BDaB0B4882487",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x4421f3efe1c6b9f9e1ba3de72f74a9abc240901659b8d6a3c5632ff3c334028c",
+      "commitHash": "N/A"
+    }
+  ],
+  "MocklstBTC": [
+    {
+      "address": "0x05Aa229Aec102f78CE0E852A812a388F076Aa555",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x2ac289fb2c49428aacabd8a0b1b04c11e73f55c1240d3d9034d612f4e4843823",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockstCORE": [
+    {
+      "address": "0x0b48aF34f4c854F5ae1A3D587da471FeA45bAD52",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x5441e1c7e96dedea3c8968559a0fb38b5aea9ba72adb9c7011ffcc0da8214c0a",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockEarn": [
+    {
+      "address": "0x0f5D1ef48f12b6f691401bfe88c2037c690a6afe",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xc92f444a759615e6dc19951e42c3c5a7a6b9a8eddb7811d55c9e3456728c53f8",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockstKAIA": [
+    {
+      "address": "0x2dE080e97B0caE9825375D31f5D0eD5751fDf16D",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x22bc93bed241939a0bcdc3c5b05adcd9321c88c68fa08da8aebd318142f6161c",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockgcKAIA": [
+    {
+      "address": "0x73eccD6288e117cAcA738BDAD4FEC51312166C1A",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xb890ee39ee4461a1e341ad828c98584a7a01fca6b1793da5bcd4942f8a18e53d",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockwgcKAIA": [
+    {
+      "address": "0x381445710b5e73d34aF196c53A3D5cDa58EDBf7A",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7934969d01c59ddd9291e5119c27052f297b566e3bd505e5c99d423cc8e82491",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockbfBTC": [
+    {
+      "address": "0xe6b98F104c1BEf218F3893ADab4160Dc73Eb8367",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xdcea3bdca315996a640f73da5bf86886f770b8a6cdff149d172cbf0530def34b",
+      "commitHash": "N/A"
+    }
+  ],
+  "ProxyAdmin": [
+    {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x38fb5c06f2c2914e8039e93848fb0de164473f35d065873724881ed74ad34f96",
+      "commitHash": "N/A"
+    }
+  ],
+  "Account": [
+    {
+      "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xe2f963c68279e0ae5c174071a551c265aa73a207c4fcba870ee0dc31cae46955",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory__Implementation": [
+    {
+      "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x35f2e62caf38376569f2d729df5e18f2c47ec1e3af9d1cfc9ef6e7bdc5124f5d",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory__Proxy": [
+    {
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xabed2b6ac8425573514562f69ad47879e83a6c69550e73f4a2d5cd38848baa7e",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory": [
+    {
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xabed2b6ac8425573514562f69ad47879e83a6c69550e73f4a2d5cd38848baa7e",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry__Implementation": [
+    {
+      "address": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x077e3828174e69b407f0ac1aa8d0e8254a6055e57b6680d30ed6ec7bca05dca3",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry__Proxy": [
+    {
+      "address": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xacbed2266f7f3a93b87804f8d5581c32621d71c3ea039cae97964666e4c4aae2",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry": [
+    {
+      "address": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xacbed2266f7f3a93b87804f8d5581c32621d71c3ea039cae97964666e4c4aae2",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist__Implementation": [
+    {
+      "address": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xc00bb4f98a7df85d4be2bf940eab85e9fbf0dd69cbb4e5bbea6a2ba4ffbb318f",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist__Proxy": [
+    {
+      "address": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x10dadb773e12048385358189f0b05969ba24fded9d3b3e9198b90c2fcf5211aa",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist": [
+    {
+      "address": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x10dadb773e12048385358189f0b05969ba24fded9d3b3e9198b90c2fcf5211aa",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mBTC__Implementation": [
+    {
+      "address": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x334dcbc6cc7c7fcc78f18af13956c26cdecb296a34b046434a32add352497c43",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mBTC__Proxy": [
+    {
+      "address": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1e1ee1c4698735884c142dc7dd2dcf09d1c8cd0a17d607b837fb6fa32a10620a",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mBTC": [
+    {
+      "address": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1e1ee1c4698735884c142dc7dd2dcf09d1c8cd0a17d607b837fb6fa32a10620a",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mCORE__Implementation": [
+    {
+      "address": "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x334dcbc6cc7c7fcc78f18af13956c26cdecb296a34b046434a32add352497c43",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mCORE__Proxy": [
+    {
+      "address": "0x9A676e781A523b5d0C0e43731313A708CB607508",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6dbac409dc05942a1d7f2e0bdf29279fed9e222ccf5561203259c491d4db70c2",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mCORE": [
+    {
+      "address": "0x9A676e781A523b5d0C0e43731313A708CB607508",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6dbac409dc05942a1d7f2e0bdf29279fed9e222ccf5561203259c491d4db70c2",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA__Implementation": [
+    {
+      "address": "0x0B306BF915C4d645ff596e518fAf3F9669b97016",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x334dcbc6cc7c7fcc78f18af13956c26cdecb296a34b046434a32add352497c43",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA__Proxy": [
+    {
+      "address": "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7c15e050c15358231713c4b22cbde92133ef0bac9cb118fe8a25c0b104c72f4d",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA": [
+    {
+      "address": "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7c15e050c15358231713c4b22cbde92133ef0bac9cb118fe8a25c0b104c72f4d",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__WETH_USD": [
+    {
+      "address": "0x5C7c905B505f0Cf40Ab6600d05e677F717916F6B",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x9a9ab9fa83caf132f833ee46145d12540c1feef86208a1585a594e5350dea8fa",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__DAI_USD": [
+    {
+      "address": "0x0D4ff719551E23185Aeb16FFbF2ABEbB90635942",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x594d4c9dd868220f60bd607e885b8757f9a4f0bef5a1826f5a28aca360a86b08",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__USDC_USD": [
+    {
+      "address": "0x85C5Dd61585773423e378146D4bEC6f8D149E248",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xcc946146048ed620ff761a912fcb8bfd2980f2fe544bbd2a6d0bf2e32c6d38a3",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__BTC_USD": [
+    {
+      "address": "0xfbAb4aa40C202E4e80390171E82379824f7372dd",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xdcb679131269014b04a45df7208f357c6925daa1a6b6409ee8199e42d575d123",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__WCORE_USD": [
+    {
+      "address": "0xAfe1b5bdEbD4ae65AF2024738bf0735fbb65d44b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xa4a253f1c6bc9e7f96bd0d322b8e0b1063d5dcd67114cd37b2acfbd1eee389a6",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__WKAIA_USD": [
+    {
+      "address": "0x2fc631e4B3018258759C52AF169200213e84ABab",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xa6a30f5a361199daa14bd20cb4821d9f01d81ecee04801994f967ddade1654a4",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__mBTC_USD": [
+    {
+      "address": "0x63cf2Cd54fE91e3545D1379abf5bfd194545259d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf60da14c3aa3a6a05d75a58e85dc4dd0955509789ff4d5c7dd556bc09c11f7d7",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_USDC": [
+    {
+      "address": "0x1e2F4432bFeF9E9Ad39DA6d272F4aFf33629c770",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xae71a178a5c9e1452fbedf5cf78683e74ccb0031c313c203a2738ee1ae693cc3",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_BTC": [
+    {
+      "address": "0x446e7636a5Fa9af46c3718719e465B547248bF62",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf2c06f2ad0bab8b3724385b9a8e1bef6259d88bf6d672ffa6351b74aaf41c21a",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_WETH": [
+    {
+      "address": "0x505d59ffFd312983Cc0eD114d7F117B91520d742",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xd0804123f8e118522b99987b8757383299aed250efd75320f85cf91ed7610d47",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_LBTC": [
+    {
+      "address": "0xed17543171C1459714cdC6519b58fFcC29A3C3c9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x0411f53f6d4a920567eb2b1bc598d44cfb614b8b9e0a10747e4add7f0ff93833",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_wstETH": [
+    {
+      "address": "0x677df0cb865368207999F2862Ece576dC56D8dF6",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x482ee730140322d4eaf4fe9750ebe35352cbe757d3eee7c88124e422bb738431",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_lstBTC": [
+    {
+      "address": "0x0Cf17D5DcDA9cF25889cEc9ae5610B0FB9725F65",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x691a96de5c96a1c4db8b38f9514ec4de609848812946379d68f6bdb82b01fd4c",
+      "commitHash": "N/A"
+    }
+  ],
+  "STCorePriceOracle": [
+    {
+      "address": "0xcEC91d876E8f003110D43381359b1bAd124e7F2b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1d046375c057dbe06a40a516b3e2f1f1d4121ae0874db49827975ef99352b4fe",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mCORE_stCORE": [
+    {
+      "address": "0x5370F78c6af2Da9cF6642382A3a75F9D5aEc9cc1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xb5e2393ed68ceeb8bf00c554ba336150aba14f2db705bf0e5c387bfb48ec4209",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAPriceOracle": [
+    {
+      "address": "0xC76A71C4492c11bbaDC841342C4Cb470b5d12193",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xb3675274adf3d86b018662f5f8641c2ad3ed1a8505e8827c4437f8a8c5329d90",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mKAIA_wgcKAIA": [
+    {
+      "address": "0xF818A7C2AFC45cF4B9DDC48933C9A1edD624e46f",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x5d3a07b32272e779d8d6b2fa805353227bde2c602141b38f046018a17b9d8975",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_bfBTC": [
+    {
+      "address": "0x8613A4029EaA95dA61AE65380aC2e7366451bF2b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf7df415d48c0da966baf1cf5894f1b65f093bfc33264af2a861e1da731a9b53f",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockSmartChefStrategy__BTC_USDC": [
+    {
+      "address": "0x20Fbd46DeEd5EEDEB6e5c87eeB31924e9CA312ad",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xc288541014ae66441feababc814c6251201e74a49796ab18d33dca2b05d7287d",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefAdapter__BTC_USDC": [
+    {
+      "address": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x95de69b5acbbb559cab230c43c5baca5fed9bb271216bdddbb75cb675420020e",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefCauldron__mBTC__Implementation": [
+    {
+      "address": "0x59b670e9fA9D0A427751Af201D676719a970857b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x8c65a94f37e3310dc23f5917aba7f913256696c780176f8e72bea025f3e8e0cc",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefCauldron__BTC_USDC__Proxy": [
+    {
+      "address": "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x67b4ac7d24b0db9cfb38e1f8b3bf85be4801fe4995faebe324e72380b3737f21",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefCauldron__BTC_USDC": [
+    {
+      "address": "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x67b4ac7d24b0db9cfb38e1f8b3bf85be4801fe4995faebe324e72380b3737f21",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockSmartChefStrategy__BTC_WETH": [
+    {
+      "address": "0xE5BD5bDC03371fB239956dbbF40bD185D6c2ea28",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x92fb323dee9e889d59d9077353f3739fec92ea10de28f1ce3c276040c3a1dfe2",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefAdapter__BTC_WETH": [
+    {
+      "address": "0xa85233C63b9Ee964Add6F2cffe00Fd84eb32338f",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xa7e724600d27abe191ab6825dfa60aefb70e9fae6cfc7b2e35908f64d2067fca",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefCauldron__BTC_WETH__Proxy": [
+    {
+      "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6c8d00ae999346249c4fdda6ca89b5bbc960472635116cbed001b0f6edbff372",
+      "commitHash": "N/A"
+    }
+  ],
+  "SmartChefCauldron__BTC_WETH": [
+    {
+      "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6c8d00ae999346249c4fdda6ca89b5bbc960472635116cbed001b0f6edbff372",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockERC4626Strategy__BTC": [
+    {
+      "address": "0x130A46b6E41DB6E1e18fb9c759F223c459190e90",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x3cc4fc6964ed9301128aab33e7f60d1d19a0c4bfc9659cd00114f0d618367d6d",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Adapter__BTC": [
+    {
+      "address": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x3efc83093bf8981e5e25a16d969cc5049461014416e7d23bade668fa963bc750",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Cauldron__mBTC__Implementation": [
+    {
+      "address": "0xc5a5C42992dECbae36851359345FE25997F5C42d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x14fe9a7b3705496db7dffa5850b08dd5f4afaba76f5d28e747c70072fa2c29e4",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Cauldron__BTC__Proxy": [
+    {
+      "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x89bf6fdd8b79ae3475031993fc124622aa3e01ab266bf1057360afb2af002da2",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Cauldron__BTC": [
+    {
+      "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x89bf6fdd8b79ae3475031993fc124622aa3e01ab266bf1057360afb2af002da2",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockERC4626Strategy__WETH": [
+    {
+      "address": "0x7290f72B5C67052DDE8e6E179F7803c493e90d3f",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf28fb34f1bb2ba5cb2d8bfa57f93b3ec1b0530fbc7cc6027173208789c729eb8",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Adapter__WETH": [
+    {
+      "address": "0xc3e53F4d16Ae77Db1c982e75a937B9f60FE63690",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1f236c39f002b8043ed29e0a09f34bb5e993f06bff65e1c4689a07147a18c660",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Cauldron__WETH__Proxy": [
+    {
+      "address": "0x84eA74d481Ee0A5332c457a4d796187F6Ba67fEB",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xe3236611ed94136a941d8aa77768e85d749baecd92c52e990be92c620cfbaae0",
+      "commitHash": "N/A"
+    }
+  ],
+  "ERC4626Cauldron__WETH": [
+    {
+      "address": "0x84eA74d481Ee0A5332c457a4d796187F6Ba67fEB",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xe3236611ed94136a941d8aa77768e85d749baecd92c52e990be92c620cfbaae0",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleAdapter__LBTC": [
+    {
+      "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x8a0b81094fd6ce5e440f3356b188b4c811305f4416fb632258a9477549e6be75",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__mBTC__Implementation": [
+    {
+      "address": "0x1613beB3B2C4f22Ee086B2b38C1476A3cE7f78E8",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x511813c265d0baee200af43e09c09eaec6542e2dd491f52f8035333cca844037",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__LBTC__Proxy": [
+    {
+      "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xcc6d3af32d8bbd10ee4f04fbe93286ef2d11b0fb7273c5362ba53aff6719dc41",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__LBTC": [
+    {
+      "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xcc6d3af32d8bbd10ee4f04fbe93286ef2d11b0fb7273c5362ba53aff6719dc41",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleAdapter__wstETH": [
+    {
+      "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf0f7c6004b4e4bba224b1fcca2d95053b904e0f80bc82833ff447eb4b52e1740",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wstETH__Proxy": [
+    {
+      "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xdd073921f93862f14c4cb2308c9a035b7777766b276fc3bc2203e517c6789e5d",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wstETH": [
+    {
+      "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xdd073921f93862f14c4cb2308c9a035b7777766b276fc3bc2203e517c6789e5d",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleAdapter__lstBTC": [
+    {
+      "address": "0x4826533B4897376654Bb4d4AD88B7faFD0C98528",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x4a3ddedc04954b9e0dd3ac55d13db680095c1fc5c95b0306934646fce6dcb043",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__lstBTC__Proxy": [
+    {
+      "address": "0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x56534fa5f25659421db544802c8600536363f9129243d843e43f921d9fe5371f",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__lstBTC": [
+    {
+      "address": "0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x56534fa5f25659421db544802c8600536363f9129243d843e43f921d9fe5371f",
+      "commitHash": "N/A"
+    }
+  ],
+  "STCoreAdapterStorage": [
+    {
+      "address": "0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x65787f4f7c5993785a422bf58a77d03492581b00262c4260f4ceb8ec08f18914",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockSTCoreAdapter": [
+    {
+      "address": "0x9d4454B023096f34B160D6B654540c56A1F81688",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x5f37d179439a82b8e32e0006d24431241898d9490c626c2897a95e352a622621",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__mCORE__Implementation": [
+    {
+      "address": "0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x2874947ac31ab24a918b50c0cb9b836423befcd10d0de89b052fc2611ebe2df6",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stCORE__Proxy": [
+    {
+      "address": "0x36C02dA8a0983159322a80FFE9F24b1acfF8B570",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x3a2b1f837466a1da64a5dd3c583c2009bfe28546a405d3925f5e281fb9983ec0",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stCORE": [
+    {
+      "address": "0x36C02dA8a0983159322a80FFE9F24b1acfF8B570",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x3a2b1f837466a1da64a5dd3c583c2009bfe28546a405d3925f5e281fb9983ec0",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAAdapterStorage": [
+    {
+      "address": "0x4c5859f0F772848b2D91F1D83E2Fe57935348029",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x871e4747723d80e515241da621f5306d766c1e70af69a438cf937cc6f97fff0f",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAAdapter": [
+    {
+      "address": "0x1291Be112d480055DaFd8a610b7d1e203891C274",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1506da9464d503bdb00a7c926732150323194732ab871982e28e0ebe75df637b",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__mKAIA__Implementation": [
+    {
+      "address": "0x5f3f1dBD7B74C6B46e8c44f98792A1dAf8d69154",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1d81d59a964dbdece5a2096739e7d06507d7e99bba807e2c2ed55b3a9dd25d8f",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stKAIA__Proxy": [
+    {
+      "address": "0xb7278A61aa25c888815aFC32Ad3cC52fF24fE575",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xade8dee7a71fecc1a30f4160bc3c37c932337c0de44b32518ebcca0215bc230b",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stKAIA": [
+    {
+      "address": "0xb7278A61aa25c888815aFC32Ad3cC52fF24fE575",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xade8dee7a71fecc1a30f4160bc3c37c932337c0de44b32518ebcca0215bc230b",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleAdapter__wgcKAIA": [
+    {
+      "address": "0x82e01223d51Eb87e16A03E24687EDF0F294da6f1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xe720679f0aae79346ff68e87e016e08f66337ba4a00e0666d9a507ffd6e942c3",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wgcKAIA__Proxy": [
+    {
+      "address": "0x2bdCC0de6bE1f7D2ee689a0342D76F52E8EFABa3",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x9392073f150bc611198bb06f4a0c7ce499b48f9cbd752dc9ec383b01bd875db8",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wgcKAIA": [
+    {
+      "address": "0x2bdCC0de6bE1f7D2ee689a0342D76F52E8EFABa3",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x9392073f150bc611198bb06f4a0c7ce499b48f9cbd752dc9ec383b01bd875db8",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleAdapter__bfBTC": [
+    {
+      "address": "0x7bc06c482DEAd17c0e297aFbC32f6e63d3846650",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7def2ff31722c39ee4e39d8085fff360161d948a1011b03903ec58fcfaba9b45",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__bfBTC__Proxy": [
+    {
+      "address": "0xc351628EB244ec633d5f21fBD6621e1a683B1181",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x54c4cc207ae7757850737bb3125c55f7161c9559b075d307ba4edc09732f2286",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__bfBTC": [
+    {
+      "address": "0xc351628EB244ec633d5f21fBD6621e1a683B1181",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x54c4cc207ae7757850737bb3125c55f7161c9559b075d307ba4edc09732f2286",
+      "commitHash": "N/A"
+    }
+  ]
+}

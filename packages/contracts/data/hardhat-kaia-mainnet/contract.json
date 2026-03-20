@@ -1,0 +1,130 @@
+{
+  "OraklPriceOracle__stKAIA": {
+    "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+    "blockNumber": 1
+  },
+  "OraklPriceOracle__wgcKAIA": {
+    "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+    "blockNumber": 1
+  },
+  "MockPriceOracle__mBTC_USD": {
+    "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+    "blockNumber": 1
+  },
+  "MockPriceOracle__WKAIA_USD": {
+    "address": "0x68B1D87F95878fE05B998F19b66F4baba5De1aed",
+    "blockNumber": 1
+  },
+  "STKAIAPriceOracle": {
+    "address": "0x3Aa5ebB10DC797CAC828524e59A333d0A371443c",
+    "blockNumber": 1
+  },
+  "MockPriceOracle2__stKAIA_USD": {
+    "address": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+    "blockNumber": 1
+  },
+  "MockPriceOracle2__mBTC_stKAIA": {
+    "address": "0x59b670e9fA9D0A427751Af201D676719a970857b",
+    "blockNumber": 1
+  },
+  "ProxyAdmin": {
+    "address": "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+    "blockNumber": 1
+  },
+  "Account": {
+    "address": "0x322813Fd9A801c5507c9de605d63CEA4f2CE6c44",
+    "blockNumber": 1
+  },
+  "AccountFactory__Implementation": {
+    "address": "0xa85233C63b9Ee964Add6F2cffe00Fd84eb32338f",
+    "blockNumber": 1
+  },
+  "AccountFactory__Proxy": {
+    "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+    "blockNumber": 1
+  },
+  "AccountFactory": {
+    "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+    "blockNumber": 1
+  },
+  "Registry__Implementation": {
+    "address": "0x7a2088a1bFc9d81c55368AE168C2C02570cB814F",
+    "blockNumber": 1
+  },
+  "Registry__Proxy": {
+    "address": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+    "blockNumber": 1
+  },
+  "Registry": {
+    "address": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+    "blockNumber": 1
+  },
+  "CallWhitelist__Implementation": {
+    "address": "0xc5a5C42992dECbae36851359345FE25997F5C42d",
+    "blockNumber": 1
+  },
+  "CallWhitelist__Proxy": {
+    "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+    "blockNumber": 1
+  },
+  "CallWhitelist": {
+    "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+    "blockNumber": 1
+  },
+  "MagniToken__mKAIA__Implementation": {
+    "address": "0x9E545E3C0baAB3E08CdfD552C960A1050f373042",
+    "blockNumber": 1
+  },
+  "MagniToken__mKAIA__Proxy": {
+    "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+    "blockNumber": 1
+  },
+  "MagniToken__mKAIA": {
+    "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+    "blockNumber": 1
+  },
+  "STKAIAAdapterStorage": {
+    "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+    "blockNumber": 1
+  },
+  "STKAIAAdapter": {
+    "address": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__mKAIA__Implementation": {
+    "address": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__stKAIA__Proxy": {
+    "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__stKAIA": {
+    "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+    "blockNumber": 1
+  },
+  "WGCKAIAPriceOracle": {
+    "address": "0x3Aa5ebB10DC797CAC828524e59A333d0A371443c",
+    "blockNumber": 1
+  },
+  "MockPriceOracle2__wgcKAIA_USD": {
+    "address": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+    "blockNumber": 1
+  },
+  "MockPriceOracle2__mBTC_wgcKAIA": {
+    "address": "0x59b670e9fA9D0A427751Af201D676719a970857b",
+    "blockNumber": 1
+  },
+  "WGCKAIAAdapter": {
+    "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__wgcKAIA__Proxy": {
+    "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+    "blockNumber": 1
+  },
+  "SimpleCauldron__wgcKAIA": {
+    "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+    "blockNumber": 1
+  }
+}

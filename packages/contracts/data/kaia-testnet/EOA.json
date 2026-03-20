@@ -1,0 +1,22 @@
+{
+  "deployer": "0x99d1285848B5981fE87EA490a78C13157524b4aB",
+  "mockDeployer": "0x3ca77d2E989659edd032D9aDfaAfF3bA9359b0f5",
+  "gov": "0xf6d4ccf60dd1f2d3758753e8d75d573660bbdfa4",
+  "liquidator": "0x785d94f7ae2d50de8c2469512ea7e695b43c5b22",
+
+  "users": [
+    "0x0f15fbddf98ab4c82baa2f5ab248b76d5932c742",
+    "0x57b36cddb600796ead337e74c3573f9356dabb0a",
+    "0xac1667c48cc3451f0a860661cdef648e6476cdf6",
+    "0xa14074e9b86eace5afb520c9964b25b137374ccd",
+    "0xfc574c41f8fb8ef85d6f0b5b0aa0430a7a3e2d5f"
+  ],
+
+  "lps": [
+    "0xd0c956e00921af258aba54c8084a3044bdc56db2",
+    "0x32bb91af8dd1eb4547c8473b8aec1c095a8fe459",
+    "0xe8c090d6dedfd69b42fc69bd97c80ab5ac06b4ab",
+    "0x9efd75f790158a03284b2f27d40babd299ee1572",
+    "0x91722937e5be3208bc2cf6dbbb6307305bbfc050"
+  ]
+}

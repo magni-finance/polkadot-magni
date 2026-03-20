@@ -1,0 +1,131 @@
+%% Magni Finance Contract Relationships and Dependencies
+
+graph TB
+    %% Registry as Central Hub
+    Registry[Registry<br/>🏛️ Central Coordinator] 
+    
+    %% Core Contracts
+    AccountFactory[AccountFactory<br/>👥 Account Creation]
+    CallPolicy[CallWhitelist<br/>🔐 Access Control]
+    MagniBTC[MagniBTC<br/>🪙 Debt Token]
+    
+    %% Account System
+    Account[Account<br/>👤 Implementation]
+    AccountProxy[AccountProxy<br/>🔄 Minimal Proxy]
+    
+    %% Cauldron Base
+    CauldronBase[CauldronBase<br/>📋 Abstract Base]
+    Cauldron[Cauldron<br/>🏦 Core Lending]
+    
+    %% Cauldron Instances
+    ERC4626Cauldron[ERC4626Cauldron<br/>📊 Vault Integration]
+    SimpleCauldron[SimpleCauldron<br/>📈 Direct Staking]
+    SmartChefCauldron[SmartChefCauldron<br/>🥞 PancakeSwap]
+    
+    %% Adapters
+    ERC4626Adapter[ERC4626Adapter<br/>🔌 Vault Adapter]
+    SimpleAdapter[SimpleAdapter<br/>🔌 Staking Adapter] 
+    SmartChefAdapter[SmartChefAdapter<br/>🔌 LP Adapter]
+    
+    %% External Interfaces
+    IAccount[IAccount<br/>📋 Account Interface]
+    ICauldron[ICauldron<br/>📋 Cauldron Interface]
+    IAdapter[IAdapter<br/>📋 Adapter Interface]
+    IRegistry[IRegistry<br/>📋 Registry Interface]
+    ICallPolicy[ICallPolicy<br/>📋 Call Policy Interface]
+    
+    %% Mock/Test Contracts
+    MockERC4626[MockERC4626Strategy<br/>🧪 Test Vault]
+    MockSmartChef[MockSmartChefStrategy<br/>🧪 Test Farm]
+    MockOracle[MockPriceOracle<br/>🧪 Test Oracle]
+    
+    %% Registry Relationships (Central Hub)
+    Registry --> AccountFactory
+    Registry --> CallPolicy
+    Registry --> MagniBTC
+    Registry -.->|"validates"| ERC4626Cauldron
+    Registry -.->|"validates"| SimpleCauldron
+    Registry -.->|"validates"| SmartChefCauldron
+    Registry -.->|"maps"| ERC4626Adapter
+    Registry -.->|"maps"| SimpleAdapter
+    Registry -.->|"maps"| SmartChefAdapter
+    
+    %% Account System Relationships
+    AccountFactory -->|"creates"| AccountProxy
+    AccountProxy -->|"delegates to"| Account
+    Account -->|"references"| AccountFactory
+    Account -.->|"implements"| IAccount
+    
+    %% Access Control Relationships
+    Account -->|"validates with"| CallPolicy
+    CallPolicy -->|"references"| Registry
+    CallPolicy -.->|"implements"| ICallPolicy
+    
+    %% Token Relationships
+    ERC4626Cauldron -->|"mints/burns"| MagniBTC
+    SimpleCauldron -->|"mints/burns"| MagniBTC
+    SmartChefCauldron -->|"mints/burns"| MagniBTC
+    MagniBTC -->|"validates via"| Registry
+    
+    %% Inheritance Relationships
+    CauldronBase -->|"inherited by"| Cauldron
+    Cauldron -->|"inherited by"| ERC4626Cauldron
+    Cauldron -->|"inherited by"| SimpleCauldron
+    Cauldron -->|"inherited by"| SmartChefCauldron
+    Cauldron -.->|"implements"| ICauldron
+    
+    %% Strategy Integration
+    ERC4626Cauldron -->|"uses"| ERC4626Adapter
+    SimpleCauldron -->|"uses"| SimpleAdapter
+    SmartChefCauldron -->|"uses"| SmartChefAdapter
+    
+    %% Adapter Relationships
+    ERC4626Adapter -.->|"implements"| IAdapter
+    SimpleAdapter -.->|"implements"| IAdapter
+    SmartChefAdapter -.->|"implements"| IAdapter
+    ERC4626Adapter -->|"interacts with"| MockERC4626
+    SmartChefAdapter -->|"interacts with"| MockSmartChef
+    
+    %% Account-Cauldron Integration
+    Account -->|"executes on"| ERC4626Cauldron
+    Account -->|"executes on"| SimpleCauldron
+    Account -->|"executes on"| SmartChefCauldron
+    
+    %% Interface Dependencies
+    Registry -.->|"implements"| IRegistry
+    Account -->|"calls"| ICauldron
+    Account -->|"calls"| IAdapter
+    
+    %% Oracle Integration (implied)
+    ERC4626Cauldron -.->|"uses"| MockOracle
+    SimpleCauldron -.->|"uses"| MockOracle
+    SmartChefCauldron -.->|"uses"| MockOracle
+    
+    %% Dependency Legend
+    subgraph "Relationship Types"
+        LegendDirect[Direct Reference] 
+        LegendValidation[Validation/Permission]
+        LegendInterface[Interface Implementation]
+        LegendInheritance[Contract Inheritance]
+        
+        LegendDirect --> LegendValidation
+        LegendValidation -.-> LegendInterface
+        LegendInterface -.-> LegendInheritance
+    end
+    
+    %% Styling
+    classDef registry fill:#fff3e0,stroke:#ff8f00,stroke-width:3px
+    classDef account fill:#e8f5e8,stroke:#4caf50
+    classDef lending fill:#f3e5f5,stroke:#9c27b0
+    classDef adapter fill:#e3f2fd,stroke:#2196f3
+    classDef interface fill:#f5f5f5,stroke:#757575
+    classDef mock fill:#fff8e1,stroke:#ffc107
+    classDef token fill:#ffebee,stroke:#f44336
+    
+    class Registry registry
+    class AccountFactory,Account,AccountProxy,CallPolicy account
+    class CauldronBase,Cauldron,ERC4626Cauldron,SimpleCauldron,SmartChefCauldron lending
+    class ERC4626Adapter,SimpleAdapter,SmartChefAdapter adapter
+    class IAccount,ICauldron,IAdapter,IRegistry,ICallPolicy interface
+    class MockERC4626,MockSmartChef,MockOracle mock
+    class MagniBTC token

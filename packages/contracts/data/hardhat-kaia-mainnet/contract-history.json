@@ -1,0 +1,297 @@
+{
+  "OraklPriceOracle__stKAIA": [
+    {
+      "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x0c5e6a016d97ea7579242bdaa7d4333957ef5b71f7807d53bd2d9e097315a656",
+      "commitHash": "N/A"
+    }
+  ],
+  "OraklPriceOracle__wgcKAIA": [
+    {
+      "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xb38fc0681f2467fffeae9889fab21f59a8f965428f5c725a0ec9a8c795d188e2",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__mBTC_USD": [
+    {
+      "address": "0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf60da14c3aa3a6a05d75a58e85dc4dd0955509789ff4d5c7dd556bc09c11f7d7",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle__WKAIA_USD": [
+    {
+      "address": "0x68B1D87F95878fE05B998F19b66F4baba5De1aed",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x948ff63dc73514f2a229ac4975f5730f994afae6c3bbb8c464f12a7ef5cc1bee",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAPriceOracle": [
+    {
+      "address": "0x3Aa5ebB10DC797CAC828524e59A333d0A371443c",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xe04dcbc4feb52046eaa4ef3c57318ff3664ef668cbb715ac14c9f34b76e56d25",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__stKAIA_USD": [
+    {
+      "address": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x132b94c0c8ffa814a92d2fa894716a7d4cfac50ceba07829198858fc4e04962d",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_stKAIA": [
+    {
+      "address": "0x59b670e9fA9D0A427751Af201D676719a970857b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x6b94f4663168f33bb373f8b586ad23c48d857e4b8192be1ec49e18a07bee2c45",
+      "commitHash": "N/A"
+    }
+  ],
+  "ProxyAdmin": [
+    {
+      "address": "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x386034b7bef41d2ee0effbdd97c85d8c030f29816bc9cfd10be1457a66fdee6d",
+      "commitHash": "N/A"
+    }
+  ],
+  "Account": [
+    {
+      "address": "0x322813Fd9A801c5507c9de605d63CEA4f2CE6c44",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7c63ea0cf41b229d60e3a0766a6112af64a3e706a73187feaba3b2d253add4b7",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory__Implementation": [
+    {
+      "address": "0xa85233C63b9Ee964Add6F2cffe00Fd84eb32338f",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xa98288f710c7c77d42d167706e0d3fa6569b2bd075871312700bd1b502fb8a0a",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory__Proxy": [
+    {
+      "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf12a0a93a49a6c0694b30467fceab73726fcacf41adde656a3fc819794f0f4b5",
+      "commitHash": "N/A"
+    }
+  ],
+  "AccountFactory": [
+    {
+      "address": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xf12a0a93a49a6c0694b30467fceab73726fcacf41adde656a3fc819794f0f4b5",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry__Implementation": [
+    {
+      "address": "0x7a2088a1bFc9d81c55368AE168C2C02570cB814F",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x077e3828174e69b407f0ac1aa8d0e8254a6055e57b6680d30ed6ec7bca05dca3",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry__Proxy": [
+    {
+      "address": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x5e88c49f6527d2c4b75e9391cf64b100b917cccc67c273339df35a428b863867",
+      "commitHash": "N/A"
+    }
+  ],
+  "Registry": [
+    {
+      "address": "0x09635F643e140090A9A8Dcd712eD6285858ceBef",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x5e88c49f6527d2c4b75e9391cf64b100b917cccc67c273339df35a428b863867",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist__Implementation": [
+    {
+      "address": "0xc5a5C42992dECbae36851359345FE25997F5C42d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xc00bb4f98a7df85d4be2bf940eab85e9fbf0dd69cbb4e5bbea6a2ba4ffbb318f",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist__Proxy": [
+    {
+      "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x8235ea7d12b7c96ae27473e8eb1ad964e982b5bc8fe9c88d68a05da7b16bbcca",
+      "commitHash": "N/A"
+    }
+  ],
+  "CallWhitelist": [
+    {
+      "address": "0x67d269191c92Caf3cD7723F116c85e6E9bf55933",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x8235ea7d12b7c96ae27473e8eb1ad964e982b5bc8fe9c88d68a05da7b16bbcca",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA__Implementation": [
+    {
+      "address": "0x9E545E3C0baAB3E08CdfD552C960A1050f373042",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x334dcbc6cc7c7fcc78f18af13956c26cdecb296a34b046434a32add352497c43",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA__Proxy": [
+    {
+      "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x80694ef8f50fe8badfbf1c7b590f86139e5bd315f5cb771885e7cbec655eee22",
+      "commitHash": "N/A"
+    }
+  ],
+  "MagniToken__mKAIA": [
+    {
+      "address": "0xa82fF9aFd8f496c3d6ac40E2a0F282E47488CFc9",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x80694ef8f50fe8badfbf1c7b590f86139e5bd315f5cb771885e7cbec655eee22",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAAdapterStorage": [
+    {
+      "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x88131afed1d2da0ea0f7767b25342c5463d7d05670ba4948c4b4c1c6b6ddf3eb",
+      "commitHash": "N/A"
+    }
+  ],
+  "STKAIAAdapter": [
+    {
+      "address": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x3bf3728a14b5891188542f49bced169682c2f721c3376fdb42e536e86ee8b792",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__mKAIA__Implementation": [
+    {
+      "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xffedb64ee931e8ceed736b4b4ee5f01c2861211f0278b35c04b1f4b039c7d270",
+      "commitHash": "N/A"
+    },
+    {
+      "address": "0xf5059a5D33d5853360D16C683c16e67980206f36",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xffedb64ee931e8ceed736b4b4ee5f01c2861211f0278b35c04b1f4b039c7d270",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stKAIA__Proxy": [
+    {
+      "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1f57f01f5cdcb209557be0cfeb858b2dfea0e6bb9bdb351b3e5f1464fb261d1e",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__stKAIA": [
+    {
+      "address": "0x998abeb3E57409262aE5b751f60747921B33613E",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x1f57f01f5cdcb209557be0cfeb858b2dfea0e6bb9bdb351b3e5f1464fb261d1e",
+      "commitHash": "N/A"
+    }
+  ],
+  "WGCKAIAPriceOracle": [
+    {
+      "address": "0x3Aa5ebB10DC797CAC828524e59A333d0A371443c",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x7e9a8b0b438dba7b09e7815616c21bf7d3e97476ca8c3dd80404a769daeb1d46",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__wgcKAIA_USD": [
+    {
+      "address": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0x8cb986c9ee704ef4ff737b588b202fad22bd3935896d66a29d3c7e798371f6c7",
+      "commitHash": "N/A"
+    }
+  ],
+  "MockPriceOracle2__mBTC_wgcKAIA": [
+    {
+      "address": "0x59b670e9fA9D0A427751Af201D676719a970857b",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xdb7747cc2d7fc977337eca61d258549eb92778585efbd9fdabb965c9794f6a11",
+      "commitHash": "N/A"
+    }
+  ],
+  "WGCKAIAAdapter": [
+    {
+      "address": "0x851356ae760d987E095750cCeb3bC6014560891C",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xb244f0cb385d5157792a93e3fcd50aa629ab9bdca0291ddf9893334b5fb315c8",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wgcKAIA__Proxy": [
+    {
+      "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xbfe6521eb6dcea3dc506df9545e9164129ba865d40f31b6e2067753275f71eba",
+      "commitHash": "N/A"
+    }
+  ],
+  "SimpleCauldron__wgcKAIA": [
+    {
+      "address": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+      "blockNumber": 1,
+      "txHash": "0x0000000000000000000000000000000000000000",
+      "initCodeHash": "0xbfe6521eb6dcea3dc506df9545e9164129ba865d40f31b6e2067753275f71eba",
+      "commitHash": "N/A"
+    }
+  ]
+}

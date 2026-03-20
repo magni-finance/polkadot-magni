@@ -1,0 +1,37 @@
+{
+  "name": "root",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.12.2",
+  "scripts": {
+    "test": "pnpm run --recursive test",
+    "build": "pnpm run --recursive build",
+    "clean": "pnpm run --recursive clean",
+    "lint": "pnpm run --recursive lint",
+    "lint:fix": "pnpm run --recursive lint:fix",
+    "format": "pnpm run --recursive format",
+    "format:check": "pnpm run --recursive format:check",
+    "version": "pnpm run --recursive version"
+  },
+  "keywords": [],
+  "author": "IHB1-Foundation",
+  "license": "ISC",
+  "devDependencies": {
+    "@changesets/cli": "^2.16.0",
+    "@eslint/eslintrc": "^3.3.1",
+    "@eslint/js": "^9.34.0",
+    "@open-rpc/typings": "^1.12.1",
+    "@typescript-eslint/eslint-plugin": "^8.41.0",
+    "@typescript-eslint/parser": "^8.41.0",
+    "eslint": "9",
+    "eslint-config-prettier": "8.3.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-mocha": "^11.1.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.3.0",
+    "prettier": "3.3.3",
+    "shelljs": "^0.8.5",
+    "typescript": "5.9.2"
+  }
+}

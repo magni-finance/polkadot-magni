@@ -1,0 +1,133 @@
+{
+  "$schema": "../../schema/call-whitelist.schema.json",
+  "values": [
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__LBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__lstBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "SimpleAdapter__bfBTC"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "IAdapter",
+        "name": "MockSTCoreAdapter"
+      },
+      "methods": [
+        {
+          "name": "deposit",
+          "allowedType": "NO_CHECK"
+        },
+        {
+          "name": "redeem",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__LBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__lstBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__bfBTC"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    },
+    {
+      "contract": {
+        "artifact": "Cauldron",
+        "name": "SimpleCauldron__stCORE"
+      },
+      "methods": [
+        {
+          "name": "borrow",
+          "allowedType": "CHECK_SOLVENCY"
+        },
+        {
+          "name": "repay",
+          "allowedType": "CHECK_SOLVENCY"
+        }
+      ]
+    }
+  ]
+}

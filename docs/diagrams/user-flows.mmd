@@ -1,0 +1,115 @@
+%% Magni Finance User Interaction Flows
+
+graph TD
+    %% Account Creation Flow
+    subgraph "Account Creation Flow"
+        A1[User visits dApp] --> A2{Has Account?}
+        A2 -->|No| A3[Connect Wallet]
+        A3 --> A4[AccountFactory.createAccount]
+        A4 --> A5[Deploy AccountProxy]
+        A5 --> A6[Initialize Account]
+        A6 --> A7[Account Ready]
+        A2 -->|Yes| A7
+    end
+    
+    %% Lending Flow
+    subgraph "Lending Flow"
+        B1[Select Collateral Type] --> B2[Choose Cauldron Market]
+        B2 --> B3[Deposit Collateral Tokens]
+        B3 --> B4[Account.execute addCollateral]
+        B4 --> B5[Cauldron deposits to Strategy]
+        B5 --> B6[Strategy earns yield]
+        B6 --> B7[Collateral tracked as shares]
+        B7 --> B8{Want to Borrow?}
+        B8 -->|Yes| B9[Calculate Max Borrow]
+        B9 --> B10[Account.execute borrow]
+        B10 --> B11[Cauldron.mint mBTC]
+        B11 --> B12[Receive mBTC tokens]
+        B8 -->|No| B13[Earn yield on collateral]
+    end
+    
+    %% Repayment Flow
+    subgraph "Repayment Flow"
+        C1[User has mBTC debt] --> C2[Acquire mBTC for repayment]
+        C2 --> C3[Account.execute repay]
+        C3 --> C4[Cauldron burns mBTC]
+        C4 --> C5[Debt reduced]
+        C5 --> C6{Full Repayment?}
+        C6 -->|Yes| C7[Debt cleared]
+        C6 -->|No| C8[Partial debt remaining]
+        C7 --> C9[Can withdraw all collateral]
+        C8 --> C10[Can withdraw partial collateral]
+    end
+    
+    %% Withdrawal Flow
+    subgraph "Withdrawal Flow"  
+        D1[User wants to withdraw] --> D2[Check available collateral]
+        D2 --> D3{Sufficient health ratio?}
+        D3 -->|Yes| D4[Account.execute removeCollateral]
+        D4 --> D5[Cauldron redeems from Strategy]
+        D5 --> D6[Strategy returns assets]
+        D6 --> D7[User receives tokens]
+        D3 -->|No| D8[Must repay debt first]
+        D8 --> C1
+    end
+    
+    %% Liquidation Flow
+    subgraph "Liquidation Flow"
+        E1[Price drops / Interest accrues] --> E2[Position becomes unhealthy]
+        E2 --> E3[Liquidator identifies position]
+        E3 --> E4[Liquidator calls liquidate]
+        E4 --> E5[Oracle validates price]
+        E5 --> E6[Withdraw collateral from Strategy]
+        E6 --> E7[Swap collateral for mBTC]
+        E7 --> E8[Burn mBTC to repay debt]
+        E8 --> E9[Pay liquidation bonus]
+        E9 --> E10[Return remaining collateral]
+    end
+    
+    %% Meta-Transaction Flow
+    subgraph "Gasless Transaction Flow"
+        F1[User signs transaction] --> F2[Relayer receives signature]
+        F2 --> F3[Relayer calls permitAndExecute]
+        F3 --> F4[Verify EIP-712 signature]
+        F4 --> F5[Execute user's transaction]
+        F5 --> F6[Relayer pays gas]
+        F6 --> F7[User gets gasless experience]
+    end
+    
+    %% Strategy Yield Flow
+    subgraph "Yield Generation Flow"
+        G1[Collateral deposited] --> G2[Adapter deposits to Strategy]
+        G2 --> G3{Strategy Type?}
+        G3 -->|ERC4626| G4[Vault generates yield]
+        G3 -->|Simple| G5[Token staking rewards]
+        G3 -->|Smart Chef| G6[LP farming rewards]
+        G4 --> G7[Yield compounds automatically]
+        G5 --> G7
+        G6 --> G7
+        G7 --> G8[User's collateral value increases]
+    end
+    
+    %% Flow Connections
+    A7 --> B1
+    B12 --> C1
+    B13 --> D1
+    E2 -.->|"Triggers"| E3
+    A7 -.->|"Alternative"| F1
+    B5 --> G1
+    
+    %% Styling
+    classDef accountFlow fill:#e3f2fd
+    classDef lendingFlow fill:#e8f5e8
+    classDef repaymentFlow fill:#fff3e0
+    classDef withdrawalFlow fill:#f3e5f5
+    classDef liquidationFlow fill:#ffebee
+    classDef metaFlow fill:#e0f2f1
+    classDef yieldFlow fill:#fce4ec
+    
+    class A1,A2,A3,A4,A5,A6,A7 accountFlow
+    class B1,B2,B3,B4,B5,B6,B7,B8,B9,B10,B11,B12,B13 lendingFlow
+    class C1,C2,C3,C4,C5,C6,C7,C8,C9,C10 repaymentFlow
+    class D1,D2,D3,D4,D5,D6,D7,D8 withdrawalFlow
+    class E1,E2,E3,E4,E5,E6,E7,E8,E9,E10 liquidationFlow
+    class F1,F2,F3,F4,F5,F6,F7 metaFlow
+    class G1,G2,G3,G4,G5,G6,G7,G8 yieldFlow

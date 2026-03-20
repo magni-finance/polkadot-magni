@@ -1,0 +1,138 @@
+{
+  "MockWDOT": {
+    "address": "0xaAAEC1b2e8389c6d02AF31dC59cb0EBf6c2FC987",
+    "blockNumber": 6598862
+  },
+  "MockBTC": {
+    "address": "0x142227cE3Ae7535a8089a1FF796F20ea287930ea",
+    "blockNumber": 6598866
+  },
+  "MockvDOT": {
+    "address": "0x1853cDdE9f1E0B3e62345f74Da9d0B1F92a439A8",
+    "blockNumber": 6598869
+  },
+  "MockLDOT": {
+    "address": "0x328dE56d60408f8A4025f635F77274CBe7A9857E",
+    "blockNumber": 6598871
+  },
+  "ProxyAdmin": {
+    "address": "0x35cCC6C59912F0E1E5298D88084fbAEf5dB77d81",
+    "blockNumber": 15641417
+  },
+  "Account": {
+    "address": "0xE7EA60Ca235dd6Fc4644A3bedcC3d532857f9D57",
+    "blockNumber": 15641418
+  },
+  "AccountFactory": {
+    "address": "0x1F638B9A655a033F133A4D4D5C2a4e72824E4A15",
+    "blockNumber": 15641420
+  },
+  "Registry": {
+    "address": "0x669e0705d6c4A0109C1dA34a99c5309C982A6ebA",
+    "blockNumber": 15641424
+  },
+  "CallWhitelist": {
+    "address": "0xf8d704Fa4A2a97A8bD7E6893ed9c827DE13d8845",
+    "blockNumber": 15641427
+  },
+  "MagniToken__mDOT": {
+    "address": "0x20216Bbb01f88464c95DC12e79C1ff302074Db18",
+    "blockNumber": 15641434
+  },
+  "MagniToken__mBTC": {
+    "address": "0xeF3c1812E02587372C78B1dd8A6EfA301F00367c",
+    "blockNumber": 15641436
+  },
+  "MockPriceOracle__WDOT_USD": {
+    "address": "0xaEaC75480cBDc6Cbb2EFeAc446127E922365B98F",
+    "blockNumber": 6598938
+  },
+  "MockPriceOracle__BTC_USD": {
+    "address": "0xC48c96656Fedd94e2F8E22BB3989Fe876a7885f2",
+    "blockNumber": 6598940
+  },
+  "MockPriceOracle__mDOT_USD": {
+    "address": "0xbC6e3c9eaA6faa01c63d1BC3ADbda77c2Ee3Ca71",
+    "blockNumber": 15641445
+  },
+  "MockPriceOracle2__mDOT_DOT": {
+    "address": "0x4265Db2aF702fD4B70a21184D78cB3052514A0fc",
+    "blockNumber": 6598944
+  },
+  "MockPriceOracle2__mDOT_vDOT": {
+    "address": "0x5ACc733e44F9D4758E2aFe0B38CA19Dc380A7dfc",
+    "blockNumber": 6598946
+  },
+  "MockPriceOracle2__mDOT_LDOT": {
+    "address": "0xA67abdBF8A28E20f61F99d26bF308e41193d6665",
+    "blockNumber": 6598948
+  },
+  "SimpleAdapter__vDOT": {
+    "address": "0xd1B545ac27079A5af242F1566Ef073759249a30e",
+    "blockNumber": 6598955
+  },
+  "SimpleCauldron__vDOT": {
+    "address": "0x3C4c8EA1E903FE5221fe335E97998AC0CA8b9E3C",
+    "blockNumber": 6598960
+  },
+  "SimpleAdapter__LDOT": {
+    "address": "0x78c7D69F27560C41B6bC55706417bA666D4b96e3",
+    "blockNumber": 6598964
+  },
+  "SimpleCauldron__LDOT": {
+    "address": "0x427A79133E67600Da3521871Cad14A60D1365D93",
+    "blockNumber": 6598967
+  },
+  "MockxcDOT": {
+    "address": "0xaAAEC1b2e8389c6d02AF31dC59cb0EBf6c2FC987",
+    "blockNumber": 15641410
+  },
+  "MockxcBTC": {
+    "address": "0x142227cE3Ae7535a8089a1FF796F20ea287930ea",
+    "blockNumber": 15641411
+  },
+  "MockxcvDOT": {
+    "address": "0x1853cDdE9f1E0B3e62345f74Da9d0B1F92a439A8",
+    "blockNumber": 15641412
+  },
+  "MockxcLDOT": {
+    "address": "0x328dE56d60408f8A4025f635F77274CBe7A9857E",
+    "blockNumber": 15641413
+  },
+  "MockPriceOracle__xcDOT_USD": {
+    "address": "0xaEaC75480cBDc6Cbb2EFeAc446127E922365B98F",
+    "blockNumber": 15641443
+  },
+  "MockPriceOracle__xcBTC_USD": {
+    "address": "0xC48c96656Fedd94e2F8E22BB3989Fe876a7885f2",
+    "blockNumber": 15641444
+  },
+  "MockPriceOracle2__mDOT_xcDOT": {
+    "address": "0x4265Db2aF702fD4B70a21184D78cB3052514A0fc",
+    "blockNumber": 15641446
+  },
+  "MockPriceOracle2__mDOT_xcvDOT": {
+    "address": "0x5ACc733e44F9D4758E2aFe0B38CA19Dc380A7dfc",
+    "blockNumber": 15641447
+  },
+  "MockPriceOracle2__mDOT_xcLDOT": {
+    "address": "0xA67abdBF8A28E20f61F99d26bF308e41193d6665",
+    "blockNumber": 15641448
+  },
+  "SimpleAdapter__xcvDOT": {
+    "address": "0xd1B545ac27079A5af242F1566Ef073759249a30e",
+    "blockNumber": 15641451
+  },
+  "SimpleCauldron__xcvDOT": {
+    "address": "0x3C4c8EA1E903FE5221fe335E97998AC0CA8b9E3C",
+    "blockNumber": 15641453
+  },
+  "SimpleAdapter__xcLDOT": {
+    "address": "0x78c7D69F27560C41B6bC55706417bA666D4b96e3",
+    "blockNumber": 15641455
+  },
+  "SimpleCauldron__xcLDOT": {
+    "address": "0x427A79133E67600Da3521871Cad14A60D1365D93",
+    "blockNumber": 15641456
+  }
+}
